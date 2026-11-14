@@ -82,7 +82,7 @@ Sistema web de gestión bibliotecaria construido con Laravel: catálogo de libro
    php artisan storage:link        # necesario para las portadas de libros (disco "public")
    ```
 
-4. Opcional: importar el catálogo completo desde datos de scraping (libros, autores, editoriales, categorías y portadas):
+4. Opcional: volver a importar o actualizar el catálogo desde `database/data/scraping/libros_scraping.json` (o pasando `--path=` con otra carpeta):
 
    ```bash
    php artisan libros:import-scraped

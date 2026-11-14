@@ -1,0 +1,4454 @@
+[
+  {
+    "codigo_libro": "ESP_001",
+    "isbn": "9788408279990",
+    "isbn_13": "9788408279990",
+    "isbn_10": null,
+    "titulo": "Alas de sangre",
+    "subtitulo": "Empireo 1",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/90/9788408279990.jpg",
+    "portada_local_path": "portadas\\ESP_001_9788408279990.jpg",
+    "descripcion": "Violet Sorrengail esperaba vivir una vida tranquila entre pergaminos, pero su comandante general la obliga a unirse a los candidatos al codiciado y letal cuadrante de jinetes de dragones de Navarre.",
+    "categoria": {
+      "categoria_principal": "Fantasía Romántica / Romantasy",
+      "todas_categorias": [
+        "Fantasía Romántica / Romantasy",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_ROMANTASY"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_PLANETA",
+      "nombre": "Editorial Planeta",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_RYARROS",
+      "nombre": "Rebecca Yarros",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 736,
+      "ano_primera_publicacion": 2023,
+      "fecha_edicion": "15-11-2023",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa dura con sobrecubierta / Ilustrado",
+      "clasificacion_thematic": "Fantasía Romántica / Romantasy"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788408279990"
+  },
+  {
+    "codigo_libro": "ESP_002",
+    "isbn": "9788408284550",
+    "isbn_13": "9788408284550",
+    "isbn_10": null,
+    "titulo": "Alas de hierro",
+    "subtitulo": "Empireo 2",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/50/9788408284550.jpg",
+    "portada_local_path": "portadas\\ESP_002_9788408284550.jpg",
+    "descripcion": "Todos esperaban que Violet Sorrengail muriera durante su primer año en el Colegio de Guerra de Basgiath. Sin embargo, la auténtica prueba de supervivencia comienza ahora.",
+    "categoria": {
+      "categoria_principal": "Fantasía Romántica / Romantasy",
+      "todas_categorias": [
+        "Fantasía Romántica / Romantasy",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_ROMANTASY"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_PLANETA",
+      "nombre": "Editorial Planeta",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_RYARROS",
+      "nombre": "Rebecca Yarros",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 896,
+      "ano_primera_publicacion": 2024,
+      "fecha_edicion": "21-02-2024",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa dura con sobrecubierta",
+      "clasificacion_thematic": "Fantasía Romántica / Romantasy"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788408284550"
+  },
+  {
+    "codigo_libro": "ESP_003",
+    "isbn": "9788408209867",
+    "isbn_13": "9788408209867",
+    "isbn_10": null,
+    "titulo": "Una corte de rosas y espinas",
+    "subtitulo": "ACOTAR 1",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/67/9788408209867.jpg",
+    "portada_local_path": "portadas\\ESP_003_9788408209867.jpg",
+    "descripcion": "Feyre es una cazadora de diecinueve años que mata a un lobo en el bosque. A cambio, una criatura monstruosa exige una fianza y la arrastra a una tierra mágica y letal.",
+    "categoria": {
+      "categoria_principal": "Fantasía Romántica / Young Adult",
+      "todas_categorias": [
+        "Fantasía Romántica / Young Adult",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_ROMANTASY"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_CROSSBOOKS",
+      "nombre": "Crossbooks",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_SJMAAS",
+      "nombre": "Sarah J. Maas",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 456,
+      "ano_primera_publicacion": 2016,
+      "fecha_edicion": "20-05-2016",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Fantasía Romántica / Young Adult"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788408209867"
+  },
+  {
+    "codigo_libro": "ESP_004",
+    "isbn": "9788408209874",
+    "isbn_13": "9788408209874",
+    "isbn_10": null,
+    "titulo": "Una corte de niebla y furia",
+    "subtitulo": "ACOTAR 2",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/74/9788408209874.jpg",
+    "portada_local_path": "portadas\\ESP_004_9788408209874.jpg",
+    "descripcion": "Feyre ha sobrevivido a las garras de Amarantha pero regresa a la Corte Primavera fracturada por dentro. Para salvar su mundo, deberá aprender a controlar sus nuevos y oscuros poderes en la Corte Noche.",
+    "categoria": {
+      "categoria_principal": "Fantasía Romántica / Young Adult",
+      "todas_categorias": [
+        "Fantasía Romántica / Young Adult",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_ROMANTASY"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_CROSSBOOKS",
+      "nombre": "Crossbooks",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_SJMAAS",
+      "nombre": "Sarah J. Maas",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 672,
+      "ano_primera_publicacion": 2017,
+      "fecha_edicion": "17-01-2017",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Fantasía Romántica / Young Adult"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788408209874"
+  },
+  {
+    "codigo_libro": "ESP_005",
+    "isbn": "9788408209881",
+    "isbn_13": "9788408209881",
+    "isbn_10": null,
+    "titulo": "Una corte de alas y ruina",
+    "subtitulo": "ACOTAR 3",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/81/9788408209881.jpg",
+    "portada_local_path": "portadas\\ESP_005_9788408209881.jpg",
+    "descripcion": "La inminente guerra se cierne sobre Prythian y Feyre deberá decidir en quién confiar mientras actúa como espía en la peligrosa corte de Tamlin.",
+    "categoria": {
+      "categoria_principal": "Fantasía Romántica / Young Adult",
+      "todas_categorias": [
+        "Fantasía Romántica / Young Adult",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_ROMANTASY"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_CROSSBOOKS",
+      "nombre": "Crossbooks",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_SJMAAS",
+      "nombre": "Sarah J. Maas",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 812,
+      "ano_primera_publicacion": 2017,
+      "fecha_edicion": "19-09-2017",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Fantasía Romántica / Young Adult"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788408209881"
+  },
+  {
+    "codigo_libro": "ESP_006",
+    "isbn": "9788408249849",
+    "isbn_13": "9788408249849",
+    "isbn_10": null,
+    "titulo": "Una corte de llamas plateadas",
+    "subtitulo": "ACOTAR 4",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/49/9788408249849.jpg",
+    "portada_local_path": "portadas\\ESP_006_9788408249849.jpg",
+    "descripcion": "Nesta Archeron siempre ha sido orgullosa, rápida para la ira y lenta para perdonar. Tras ser forzada a entrar en el Caldero, se debate en un pozo de dolor y rabia junto a Cassian.",
+    "categoria": {
+      "categoria_principal": "Fantasía / Romantasy",
+      "todas_categorias": [
+        "Fantasía / Romantasy",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_ROMANTASY"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_CROSSBOOKS",
+      "nombre": "Crossbooks",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_SJMAAS",
+      "nombre": "Sarah J. Maas",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 736,
+      "ano_primera_publicacion": 2021,
+      "fecha_edicion": "10-11-2021",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Fantasía / Romantasy"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788408249849"
+  },
+  {
+    "codigo_libro": "ESP_007",
+    "isbn": "9788420453125",
+    "isbn_13": "9788420453125",
+    "isbn_10": null,
+    "titulo": "Casa de tierra y sangre",
+    "subtitulo": "Ciudad Medialuna 1",
+    "portada_url_hd": "https://books.google.com/books/content?vid=ISBN9788420453125&printsec=frontcover&img=1&zoom=3",
+    "portada_local_path": "portadas\\ESP_007_9788420453125.jpg",
+    "descripcion": "Bryce Quinlan tenía la vida perfecta hasta que un demonio asesinó a sus mejores amigos. Años después, el asesino vuelve a actuar y Bryce se une a un guerrero caído para vengar su memoria.",
+    "categoria": {
+      "categoria_principal": "Fantasía Urbana",
+      "todas_categorias": [
+        "Fantasía Urbana",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_FANTASIA"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_ALFAGUARA",
+      "nombre": "Alfaguara",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_SJMAAS",
+      "nombre": "Sarah J. Maas",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 800,
+      "ano_primera_publicacion": 2020,
+      "fecha_edicion": "10-09-2020",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Fantasía Urbana"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788420453125"
+  },
+  {
+    "codigo_libro": "ESP_008",
+    "isbn": "9788420456867",
+    "isbn_13": "9788420456867",
+    "isbn_10": null,
+    "titulo": "Casa de cielo y aliento",
+    "subtitulo": "Ciudad Medialuna 2",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/67/9788420456867.jpg",
+    "portada_local_path": "portadas\\ESP_008_9788420456867.jpg",
+    "descripcion": "Bryce Quinlan y Hunt Athalar intentan relajarse y encontrar una vida normal tras salvar Ciudad Medialuna, pero los rebeldes amenazan con quebrar el poder de los Asteri.",
+    "categoria": {
+      "categoria_principal": "Fantasía Urbana",
+      "todas_categorias": [
+        "Fantasía Urbana",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_FANTASIA"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_ALFAGUARA",
+      "nombre": "Alfaguara",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_SJMAAS",
+      "nombre": "Sarah J. Maas",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 840,
+      "ano_primera_publicacion": 2022,
+      "fecha_edicion": "03-03-2022",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Fantasía Urbana"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788420456867"
+  },
+  {
+    "codigo_libro": "ESP_009",
+    "isbn": "9788420476834",
+    "isbn_13": "9788420476834",
+    "isbn_10": null,
+    "titulo": "Casa de llama y sombra",
+    "subtitulo": "Ciudad Medialuna 3",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/34/9788420476834.jpg",
+    "portada_local_path": "portadas\\ESP_009_9788420476834.jpg",
+    "descripcion": "Varada en un mundo extraño, Bryce debe reunir todo su ingenio para regresar a casa. Con el destino de su mundo en la balanza, ningún secreto permanecerá a salvo.",
+    "categoria": {
+      "categoria_principal": "Fantasía Urbana",
+      "todas_categorias": [
+        "Fantasía Urbana",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_FANTASIA"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_ALFAGUARA",
+      "nombre": "Alfaguara",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_SJMAAS",
+      "nombre": "Sarah J. Maas",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 864,
+      "ano_primera_publicacion": 2024,
+      "fecha_edicion": "30-01-2024",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Fantasía Urbana"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788420476834"
+  },
+  {
+    "codigo_libro": "ESP_010",
+    "isbn": "9788494801129",
+    "isbn_13": "9788494801129",
+    "isbn_10": null,
+    "titulo": "El príncipe cruel",
+    "subtitulo": "Los habitantes del aire 1",
+    "portada_url_hd": "https://books.google.com/books/content?vid=ISBN9788494801129&printsec=frontcover&img=1&zoom=3",
+    "portada_local_path": "portadas\\ESP_010_9788494801129.jpg",
+    "descripcion": "Jude tenía siete años cuando sus padres fueron asesinados y fue llevada al reino traicionero de Elfhame. Diez años después, Jude anhela ganarse un lugar en la corte a cualquier precio.",
+    "categoria": {
+      "categoria_principal": "Fantasía / Fae",
+      "todas_categorias": [
+        "Fantasía / Fae",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_FANTASIA"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_HIDRA",
+      "nombre": "Editorial Hidra",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_HBLACK",
+      "nombre": "Holly Black",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 528,
+      "ano_primera_publicacion": 2018,
+      "fecha_edicion": "19-11-2018",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Fantasía / Fae"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788494801129"
+  },
+  {
+    "codigo_libro": "ESP_0104",
+    "isbn": "9788491815853",
+    "isbn_13": "9788491815853",
+    "isbn_10": null,
+    "titulo": "Lecciones de química",
+    "subtitulo": "Novela feminista y comedia",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/53/9788491815853.jpg",
+    "portada_local_path": "portadas\\ESP_0104_9788491815853.jpg",
+    "descripcion": "Elizabeth Zott es una brillante científica de los años sesenta cuyo equipo exclusivamente masculino no la toma en serio. Años después, se convierte en la estrella de un programa de cocina revolucionario.",
+    "categoria": {
+      "categoria_principal": "Ficción Histórica / Humor",
+      "todas_categorias": [
+        "Ficción Histórica / Humor",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_FICCION"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_SALAMANDRA",
+      "nombre": "Salamandra",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_BGARMUS",
+      "nombre": "Bonnie Garmus",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 464,
+      "ano_primera_publicacion": 2022,
+      "fecha_edicion": "19-05-2022",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Ficción Histórica / Humor"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788491815853"
+  },
+  {
+    "codigo_libro": "ESP_011",
+    "isbn": "9788417589257",
+    "isbn_13": "9788417589257",
+    "isbn_10": null,
+    "titulo": "El rey malvado",
+    "subtitulo": "Los habitantes del aire 2",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/57/9788417589257.jpg",
+    "portada_local_path": "portadas\\ESP_011_9788417589257.jpg",
+    "descripcion": "Para mantener a su hermano a salvo, Jude ha atado al rey Cardan con un juramento de obediencia de un año y un día, convirtiéndose en el poder secreto tras el trono.",
+    "categoria": {
+      "categoria_principal": "Fantasía / Fae",
+      "todas_categorias": [
+        "Fantasía / Fae",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_FANTASIA"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_HIDRA",
+      "nombre": "Editorial Hidra",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_HBLACK",
+      "nombre": "Holly Black",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 480,
+      "ano_primera_publicacion": 2019,
+      "fecha_edicion": "04-11-2019",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Fantasía / Fae"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788417589257"
+  },
+  {
+    "codigo_libro": "ESP_012",
+    "isbn": "9788417589882",
+    "isbn_13": "9788417589882",
+    "isbn_10": null,
+    "titulo": "La reina de la nada",
+    "subtitulo": "Los habitantes del aire 3",
+    "portada_url_hd": "https://books.google.com/books/content?vid=ISBN9788417589882&printsec=frontcover&img=1&zoom=3",
+    "portada_local_path": "portadas\\ESP_012_9788417589882.jpg",
+    "descripcion": "Exiliada de Elfhame y desprovista de su poder, Jude es una reina mortal en el mundo humano. Pero cuando surge una amenaza mortal para su hermana, debe arriesgarlo todo.",
+    "categoria": {
+      "categoria_principal": "Fantasía / Fae",
+      "todas_categorias": [
+        "Fantasía / Fae",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_FANTASIA"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_HIDRA",
+      "nombre": "Editorial Hidra",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_HBLACK",
+      "nombre": "Holly Black",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 448,
+      "ano_primera_publicacion": 2020,
+      "fecha_edicion": "16-11-2020",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Fantasía / Fae"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788417589882"
+  },
+  {
+    "codigo_libro": "ESP_013",
+    "isbn": "9788417854447",
+    "isbn_13": "9788417854447",
+    "isbn_10": null,
+    "titulo": "Érase una vez un corazón roto",
+    "subtitulo": "Trilogía Corazón Roto 1",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/47/9788417854447.jpg",
+    "portada_local_path": "portadas\\ESP_013_9788417854447.jpg",
+    "descripcion": "Evangeline Fox creía en el amor verdadero hasta que descubre que el amor de su vida va a casarse con otra. Desesperada, hace un pacto con el carismático y perverso Príncipe de Corazones.",
+    "categoria": {
+      "categoria_principal": "Fantasía Romántica / Cuentos de hadas",
+      "todas_categorias": [
+        "Fantasía Romántica / Cuentos de hadas",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_ROMANTASY"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_PUCK",
+      "nombre": "Puck",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_SGARBER",
+      "nombre": "Stephanie Garber",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 416,
+      "ano_primera_publicacion": 2021,
+      "fecha_edicion": "12-10-2021",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Fantasía Romántica / Cuentos de hadas"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788417854447"
+  },
+  {
+    "codigo_libro": "ESP_014",
+    "isbn": "9788417854720",
+    "isbn_13": "9788417854720",
+    "isbn_10": null,
+    "titulo": "La balada de nunca jamás",
+    "subtitulo": "Trilogía Corazón Roto 2",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/20/9788417854720.jpg",
+    "portada_local_path": "portadas\\ESP_014_9788417854720.jpg",
+    "descripcion": "Tras la traición de Jacks, Evangeline jura que nunca volverá a confiar en él. Pero una nueva maldición la obliga a colaborar nuevamente con el letal Destino.",
+    "categoria": {
+      "categoria_principal": "Fantasía Romántica",
+      "todas_categorias": [
+        "Fantasía Romántica",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_ROMANTASY"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_PUCK",
+      "nombre": "Puck",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_SGARBER",
+      "nombre": "Stephanie Garber",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 448,
+      "ano_primera_publicacion": 2022,
+      "fecha_edicion": "04-10-2022",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Fantasía Romántica"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788417854720"
+  },
+  {
+    "codigo_libro": "ESP_015",
+    "isbn": "9788417854935",
+    "isbn_13": "9788417854935",
+    "isbn_10": null,
+    "titulo": "Una maldición de amor verdadero",
+    "subtitulo": "Trilogía Corazón Roto 3",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/35/9788417854935.jpg",
+    "portada_local_path": "portadas\\ESP_015_9788417854935.jpg",
+    "descripcion": "El cierre apoteósico de la historia entre Evangeline y Jacks, donde la memoria, la sangre y los finales felices deberán ser disputados en una batalla desesperada.",
+    "categoria": {
+      "categoria_principal": "Fantasía Romántica",
+      "todas_categorias": [
+        "Fantasía Romántica",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_ROMANTASY"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_PUCK",
+      "nombre": "Puck",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_SGARBER",
+      "nombre": "Stephanie Garber",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 448,
+      "ano_primera_publicacion": 2023,
+      "fecha_edicion": "17-10-2023",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Fantasía Romántica"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788417854935"
+  },
+  {
+    "codigo_libro": "ESP_016",
+    "isbn": "9788408287711",
+    "isbn_13": "9788408287711",
+    "isbn_10": null,
+    "titulo": "Powerless",
+    "subtitulo": "Trilogía Powerless 1",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/11/9788408287711.jpg",
+    "portada_local_path": "portadas\\ESP_016_9788408287711.jpg",
+    "descripcion": "En el reino de Ilya, los que carecen de poderes son eliminados. Paedyn Gray sobrevive fingiendo ser una psíquica en los letales Ensayos de Purga, vigilada por el príncipe ejecutor.",
+    "categoria": {
+      "categoria_principal": "Romantasy / Distopía",
+      "todas_categorias": [
+        "Romantasy / Distopía",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_ROMANTASY"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_CROSSBOOKS",
+      "nombre": "Crossbooks",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_LROBERTS",
+      "nombre": "Lauren Roberts",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 528,
+      "ano_primera_publicacion": 2024,
+      "fecha_edicion": "15-05-2024",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Romantasy / Distopía"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788408287711"
+  },
+  {
+    "codigo_libro": "ESP_017",
+    "isbn": "9788419266507",
+    "isbn_13": "9788419266507",
+    "isbn_10": null,
+    "titulo": "Babel",
+    "subtitulo": "O la necesidad de la violencia",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/07/9788419266507.jpg",
+    "portada_local_path": "portadas\\ESP_017_9788419266507.jpg",
+    "descripcion": "En la Universidad de Oxford de una Inglaterra victoriana alternativa, el Instituto Real de Traducción —conocido como Babel— utiliza barras de plata mágica para alimentar el poder del Imperio británico.",
+    "categoria": {
+      "categoria_principal": "Fantasía Histórica / Dark Academia",
+      "todas_categorias": [
+        "Fantasía Histórica / Dark Academia",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_FANTASIA"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_HIDRA",
+      "nombre": "Editorial Hidra",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_RFKUANG",
+      "nombre": "R. F. Kuang",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 736,
+      "ano_primera_publicacion": 2023,
+      "fecha_edicion": "22-05-2023",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa dura con sobrecubierta",
+      "clasificacion_thematic": "Fantasía Histórica / Dark Academia"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788419266507"
+  },
+  {
+    "codigo_libro": "ESP_018",
+    "isbn": "9788417589639",
+    "isbn_13": "9788417589639",
+    "isbn_10": null,
+    "titulo": "La guerra de la amapola",
+    "subtitulo": "Trilogía de la Amapola 1",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/39/9788417589639.jpg",
+    "portada_local_path": "portadas\\ESP_018_9788417589639.jpg",
+    "descripcion": "Rin es una huérfana de guerra que sorprende a todo el Imperio de Nikan al aprobar el examen imperial para entrar en la academia militar más prestigiosa de Sinegard.",
+    "categoria": {
+      "categoria_principal": "Grimdark Fantasy",
+      "todas_categorias": [
+        "Grimdark Fantasy",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_FANTASIA"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_HIDRA",
+      "nombre": "Editorial Hidra",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_RFKUANG",
+      "nombre": "R. F. Kuang",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 624,
+      "ano_primera_publicacion": 2020,
+      "fecha_edicion": "21-09-2020",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Grimdark Fantasy"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788417589639"
+  },
+  {
+    "codigo_libro": "ESP_019",
+    "isbn": "9788418037832",
+    "isbn_13": "9788418037832",
+    "isbn_10": null,
+    "titulo": "Trenza del mar Esmeralda",
+    "subtitulo": "Novela Secreta 1 (Cosmere)",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/32/9788418037832.jpg",
+    "portada_local_path": "portadas\\ESP_019_9788418037832.jpg",
+    "descripcion": "Una joven que vive en una roca en medio de un mar de esporas letales se embarca en un viaje en barco pirata para rescatar a su gran amor de las garras de la Hechicera.",
+    "categoria": {
+      "categoria_principal": "Fantasía Épica (Cosmere)",
+      "todas_categorias": [
+        "Fantasía Épica (Cosmere)",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_COSMERE"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_NOVA",
+      "nombre": "Nova",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_BSANDERSON",
+      "nombre": "Brandon Sanderson",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 560,
+      "ano_primera_publicacion": 2023,
+      "fecha_edicion": "19-01-2023",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa dura ilustrada",
+      "clasificacion_thematic": "Fantasía Épica (Cosmere)"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788418037832"
+  },
+  {
+    "codigo_libro": "ESP_020",
+    "isbn": "9788418037856",
+    "isbn_13": "9788418037856",
+    "isbn_10": null,
+    "titulo": "Yumi y el pintor de pesadillas",
+    "subtitulo": "Novela Secreta 3 (Cosmere)",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/56/9788418037856.jpg",
+    "portada_local_path": "portadas\\ESP_020_9788418037856.jpg",
+    "descripcion": "Yumi proviene de una tierra donde los espíritus deben ser apaciguados apilando piedras; Nikaro vive en una ciudad rodeada por una oscuridad perpétua pintando pesadillas vivientes.",
+    "categoria": {
+      "categoria_principal": "Fantasía Épica (Cosmere)",
+      "todas_categorias": [
+        "Fantasía Épica (Cosmere)",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_COSMERE"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_NOVA",
+      "nombre": "Nova",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_BSANDERSON",
+      "nombre": "Brandon Sanderson",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 528,
+      "ano_primera_publicacion": 2023,
+      "fecha_edicion": "13-07-2023",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa dura ilustrada",
+      "clasificacion_thematic": "Fantasía Épica (Cosmere)"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788418037856"
+  },
+  {
+    "codigo_libro": "ESP_021",
+    "isbn": "9788466667609",
+    "isbn_13": "9788466667609",
+    "isbn_10": null,
+    "titulo": "El ritmo de la guerra",
+    "subtitulo": "El Archivo de las Tormentas 4",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/09/9788466667609.jpg",
+    "portada_local_path": "portadas\\ESP_021_9788466667609.jpg",
+    "descripcion": "Tras formar una coalición contra la invasión de los Fusionados, Dalinar Kholin y los Caballeros Radiantes se enfrentan a un punto muerto bélico en Urithiru.",
+    "categoria": {
+      "categoria_principal": "Fantasía Épica (Cosmere)",
+      "todas_categorias": [
+        "Fantasía Épica (Cosmere)",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_COSMERE"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_NOVA",
+      "nombre": "Nova",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_BSANDERSON",
+      "nombre": "Brandon Sanderson",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 1408,
+      "ano_primera_publicacion": 2020,
+      "fecha_edicion": "19-11-2020",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa dura con sobrecubierta",
+      "clasificacion_thematic": "Fantasía Épica (Cosmere)"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788466667609"
+  },
+  {
+    "codigo_libro": "ESP_022",
+    "isbn": "9788416587421",
+    "isbn_13": "9788416587421",
+    "isbn_10": null,
+    "titulo": "Seis de cuervos",
+    "subtitulo": "Grishaverse 1",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/21/9788416587421.jpg",
+    "portada_local_path": "portadas\\ESP_022_9788416587421.jpg",
+    "descripcion": "Ketterdam es una ciudad portuaria bulliciosa donde se puede comprar de todo al precio adecuado. Kaz Brekker, un prodigio criminal, recibe una oferta imposible de rechazar.",
+    "categoria": {
+      "categoria_principal": "Fantasía / Heist",
+      "todas_categorias": [
+        "Fantasía / Heist",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_FANTASIA"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_HIDRA",
+      "nombre": "Editorial Hidra",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_LBARDUGO",
+      "nombre": "Leigh Bardugo",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 544,
+      "ano_primera_publicacion": 2016,
+      "fecha_edicion": "26-09-2016",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Fantasía / Heist"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788416587421"
+  },
+  {
+    "codigo_libro": "ESP_023",
+    "isbn": "9788466664417",
+    "isbn_13": "9788466664417",
+    "isbn_10": null,
+    "titulo": "Reina roja",
+    "subtitulo": "Trilogía Antonia Scott 1",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/17/9788466664417.jpg",
+    "portada_local_path": "portadas\\ESP_023_9788466664417.jpg",
+    "descripcion": "Antonia Scott es especial. Tiene una inteligencia extraordinaria que le permitió resolver decenas de crímenes, pero ahora vive encerrada en su ático de Madrid sin querer salir.",
+    "categoria": {
+      "categoria_principal": "Thriller Psicológico / Novela Negra",
+      "todas_categorias": [
+        "Thriller Psicológico / Novela Negra",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_THRILLER"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_EDICIONESB",
+      "nombre": "Ediciones B",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_JGJURADO",
+      "nombre": "Juan Gómez-Jurado",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "España"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 568,
+      "ano_primera_publicacion": 2018,
+      "fecha_edicion": "08-11-2018",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa dura con sobrecubierta",
+      "clasificacion_thematic": "Thriller Psicológico / Novela Negra"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788466664417"
+  },
+  {
+    "codigo_libro": "ESP_024",
+    "isbn": "9788466666466",
+    "isbn_13": "9788466666466",
+    "isbn_10": null,
+    "titulo": "Loba negra",
+    "subtitulo": "Trilogía Antonia Scott 2",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/66/9788466666466.jpg",
+    "portada_local_path": "portadas\\ESP_024_9788466666466.jpg",
+    "descripcion": "Antonia Scott no tiene miedo a nada. Salvo a sí misma. Pero hay alguien más letal que ella en la Costa del Sol: la Loba Negra, una sicaria de la mafia rusa que no deja cabos sueltos.",
+    "categoria": {
+      "categoria_principal": "Thriller Psicológico",
+      "todas_categorias": [
+        "Thriller Psicológico",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_THRILLER"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_EDICIONESB",
+      "nombre": "Ediciones B",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_JGJURADO",
+      "nombre": "Juan Gómez-Jurado",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "España"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 544,
+      "ano_primera_publicacion": 2019,
+      "fecha_edicion": "24-10-2019",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa dura con sobrecubierta",
+      "clasificacion_thematic": "Thriller Psicológico"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788466666466"
+  },
+  {
+    "codigo_libro": "ESP_025",
+    "isbn": "9788466668545",
+    "isbn_13": "9788466668545",
+    "isbn_10": null,
+    "titulo": "Rey blanco",
+    "subtitulo": "Trilogía Antonia Scott 3",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/45/9788466668545.jpg",
+    "portada_local_path": "portadas\\ESP_025_9788466668545.jpg",
+    "descripcion": "El desenlace del mayor fenómeno del thriller español: 'Espero que no te hayas olvidado de mí. Jugamos?' Antonia Scott recibe un mensaje demoledor que la obligará a disputar la partida final.",
+    "categoria": {
+      "categoria_principal": "Thriller Psicológico",
+      "todas_categorias": [
+        "Thriller Psicológico",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_THRILLER"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_EDICIONESB",
+      "nombre": "Ediciones B",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_JGJURADO",
+      "nombre": "Juan Gómez-Jurado",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "España"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 528,
+      "ano_primera_publicacion": 2020,
+      "fecha_edicion": "05-11-2020",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa dura con sobrecubierta",
+      "clasificacion_thematic": "Thriller Psicológico"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788466668545"
+  },
+  {
+    "codigo_libro": "ESP_026",
+    "isbn": "9788466672474",
+    "isbn_13": "9788466672474",
+    "isbn_10": null,
+    "titulo": "Todo arde",
+    "subtitulo": "Serie Aura Reyes 1",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/74/9788466672474.jpg",
+    "portada_local_path": "portadas\\ESP_026_9788466672474.jpg",
+    "descripcion": "Esta es la historia de tres mujeres que lo han perdido todo y deciden vengarse del banquero corrupto que destruyó sus vidas, ejecutando el plan más audaz jamás pensado.",
+    "categoria": {
+      "categoria_principal": "Thriller de Venganza",
+      "todas_categorias": [
+        "Thriller de Venganza",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_THRILLER"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_EDICIONESB",
+      "nombre": "Ediciones B",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_JGJURADO",
+      "nombre": "Juan Gómez-Jurado",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "España"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 600,
+      "ano_primera_publicacion": 2022,
+      "fecha_edicion": "18-10-2022",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa dura con sobrecubierta",
+      "clasificacion_thematic": "Thriller de Venganza"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788466672474"
+  },
+  {
+    "codigo_libro": "ESP_027",
+    "isbn": "9788466676342",
+    "isbn_13": "9788466676342",
+    "isbn_10": null,
+    "titulo": "Todo vuelve",
+    "subtitulo": "Serie Aura Reyes 2",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/42/9788466676342.jpg",
+    "portada_local_path": "portadas\\ESP_027_9788466676342.jpg",
+    "descripcion": "Todo lo que Aura Reyes planeó se complica cuando los enemigos más poderosos mueven ficha. La secuela imparable de Todo Arde que mantiene el pulso al límite.",
+    "categoria": {
+      "categoria_principal": "Thriller de Venganza",
+      "todas_categorias": [
+        "Thriller de Venganza",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_THRILLER"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_EDICIONESB",
+      "nombre": "Ediciones B",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_JGJURADO",
+      "nombre": "Juan Gómez-Jurado",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "España"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 608,
+      "ano_primera_publicacion": 2023,
+      "fecha_edicion": "24-10-2023",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa dura con sobrecubierta",
+      "clasificacion_thematic": "Thriller de Venganza"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788466676342"
+  },
+  {
+    "codigo_libro": "ESP_028",
+    "isbn": "9788483658963",
+    "isbn_13": "9788483658963",
+    "isbn_10": null,
+    "titulo": "El día que se perdió la cordura",
+    "subtitulo": "Novela de suspense",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/63/9788483658963.jpg",
+    "portada_local_path": "portadas\\ESP_028_9788483658963.jpg",
+    "descripcion": "Boston, 24 de diciembre. Un hombre camina desnudo con la cabeza decapitada de una joven en las manos. El director del centro psiquiátrico y una inspectora del FBI deberán desentrañar la verdad.",
+    "categoria": {
+      "categoria_principal": "Thriller Psicológico",
+      "todas_categorias": [
+        "Thriller Psicológico",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_THRILLER"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_SUMA",
+      "nombre": "Suma de Letras",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_JCASTILLO",
+      "nombre": "Javier Castillo",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "España"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 464,
+      "ano_primera_publicacion": 2017,
+      "fecha_edicion": "16-02-2017",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Thriller Psicológico"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788483658963"
+  },
+  {
+    "codigo_libro": "ESP_029",
+    "isbn": "9788491292029",
+    "isbn_13": "9788491292029",
+    "isbn_10": null,
+    "titulo": "El día que se perdió el amor",
+    "subtitulo": "Bilogía de la Cordura 2",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/29/9788491292029.jpg",
+    "portada_local_path": "portadas\\ESP_029_9788491292029.jpg",
+    "descripcion": "A las doce de la mañana del 14 de diciembre, una joven desnuda y llena de magulladuras se presenta en las instalaciones del FBI en Nueva York con un mensaje escalofriante.",
+    "categoria": {
+      "categoria_principal": "Thriller Psicológico",
+      "todas_categorias": [
+        "Thriller Psicológico",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_THRILLER"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_SUMA",
+      "nombre": "Suma de Letras",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_JCASTILLO",
+      "nombre": "Javier Castillo",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "España"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 416,
+      "ano_primera_publicacion": 2018,
+      "fecha_edicion": "11-01-2018",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Thriller Psicológico"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788491292029"
+  },
+  {
+    "codigo_libro": "ESP_030",
+    "isbn": "9788491292661",
+    "isbn_13": "9788491292661",
+    "isbn_10": null,
+    "titulo": "La chica de nieve",
+    "subtitulo": "Serie Miren Triggs 1",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/61/9788491292661.jpg",
+    "portada_local_path": "portadas\\ESP_030_9788491292661.jpg",
+    "descripcion": "Nueva York, 1998, desfile de Acción de Gracias. Kiera Templeton, de tres años, desaparece entre la multitud. Años después, una cinta de vídeo llega a la redacción de un periódico.",
+    "categoria": {
+      "categoria_principal": "Misterio / Suspense",
+      "todas_categorias": [
+        "Misterio / Suspense",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_THRILLER"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_SUMA",
+      "nombre": "Suma de Letras",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_JCASTILLO",
+      "nombre": "Javier Castillo",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "España"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 512,
+      "ano_primera_publicacion": 2020,
+      "fecha_edicion": "12-03-2020",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Misterio / Suspense"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788491292661"
+  },
+  {
+    "codigo_libro": "ESP_031",
+    "isbn": "9788491295242",
+    "isbn_13": "9788491295242",
+    "isbn_10": null,
+    "titulo": "El juego del alma",
+    "subtitulo": "Serie Miren Triggs 2",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/42/9788491295242.jpg",
+    "portada_local_path": "portadas\\ESP_031_9788491295242.jpg",
+    "descripcion": "Una chica de quince años aparece crucificada en un suburbio de Nueva York. Miren Triggs, periodista de investigación, recibe un sobre con la polaroid de otra joven amordazada.",
+    "categoria": {
+      "categoria_principal": "Misterio / Suspense",
+      "todas_categorias": [
+        "Misterio / Suspense",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_THRILLER"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_SUMA",
+      "nombre": "Suma de Letras",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_JCASTILLO",
+      "nombre": "Javier Castillo",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "España"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 528,
+      "ano_primera_publicacion": 2021,
+      "fecha_edicion": "25-03-2021",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Misterio / Suspense"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788491295242"
+  },
+  {
+    "codigo_libro": "ESP_032",
+    "isbn": "9788491298717",
+    "isbn_13": "9788491298717",
+    "isbn_10": null,
+    "titulo": "La grieta del silencio",
+    "subtitulo": "Serie Miren Triggs 3",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/17/9788491298717.jpg",
+    "portada_local_path": "portadas\\ESP_032_9788491298717.jpg",
+    "descripcion": "La investigación del enigma que obsesionó a Miren Triggs durante años: la desaparición de Daniel Miller en 1981 en un lago de Staten Island.",
+    "categoria": {
+      "categoria_principal": "Misterio / Suspense",
+      "todas_categorias": [
+        "Misterio / Suspense",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_THRILLER"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_SUMA",
+      "nombre": "Suma de Letras",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_JCASTILLO",
+      "nombre": "Javier Castillo",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "España"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 448,
+      "ano_primera_publicacion": 2024,
+      "fecha_edicion": "16-04-2024",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Misterio / Suspense"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788491298717"
+  },
+  {
+    "codigo_libro": "ESP_033",
+    "isbn": "9788466373722",
+    "isbn_13": "9788466373722",
+    "isbn_10": null,
+    "titulo": "La asistenta",
+    "subtitulo": "Trilogía La asistenta 1",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/22/9788466373722.jpg",
+    "portada_local_path": "portadas\\ESP_033_9788466373722.jpg",
+    "descripcion": "Millie consigue trabajo como asistenta en la opulenta casa de los Winchester. Limpia, cocina y cuida de su hija, pero pronto descubre que la puerta de su habitación solo se cierra por fuera.",
+    "categoria": {
+      "categoria_principal": "Thriller Psicológico",
+      "todas_categorias": [
+        "Thriller Psicológico",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_THRILLER"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_SUMA",
+      "nombre": "Suma de Letras",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_FMCFADDEN",
+      "nombre": "Freida McFadden",
+      "seudonimo": "Freida McFadden (Seudónimo literario)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 336,
+      "ano_primera_publicacion": 2023,
+      "fecha_edicion": "15-06-2023",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Thriller Psicológico"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788466373722"
+  },
+  {
+    "codigo_libro": "ESP_034",
+    "isbn": "9788466374095",
+    "isbn_13": "9788466374095",
+    "isbn_10": null,
+    "titulo": "El secreto de la asistenta",
+    "subtitulo": "Trilogía La asistenta 2",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/95/9788466374095.jpg",
+    "portada_local_path": "portadas\\ESP_034_9788466374095.jpg",
+    "descripcion": "Millie empieza a trabajar para una nueva familia en un lujoso ático de Manhattan. Su nueva jefa, Wendy Garrick, nunca sale de su dormitorio y Millie escucha llantos a medianoche.",
+    "categoria": {
+      "categoria_principal": "Thriller Psicológico",
+      "todas_categorias": [
+        "Thriller Psicológico",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_THRILLER"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_SUMA",
+      "nombre": "Suma de Letras",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_FMCFADDEN",
+      "nombre": "Freida McFadden",
+      "seudonimo": "Freida McFadden (Seudónimo literario)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 336,
+      "ano_primera_publicacion": 2023,
+      "fecha_edicion": "02-11-2023",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Thriller Psicológico"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788466374095"
+  },
+  {
+    "codigo_libro": "ESP_035",
+    "isbn": "9788466376822",
+    "isbn_13": "9788466376822",
+    "isbn_10": null,
+    "titulo": "La asistenta te vigila",
+    "subtitulo": "Trilogía La asistenta 3",
+    "portada_url_hd": "https://books.google.com/books/content?vid=ISBN9788466376822&printsec=frontcover&img=1&zoom=3",
+    "portada_local_path": "portadas\\ESP_035_9788466376822.jpg",
+    "descripcion": "Años después, Millie se muda a un apacible vecindario residencial con su propia familia. Sin embargo, los vecinos guardan secretos más oscuros que los suyos.",
+    "categoria": {
+      "categoria_principal": "Thriller Psicológico",
+      "todas_categorias": [
+        "Thriller Psicológico",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_THRILLER"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_SUMA",
+      "nombre": "Suma de Letras",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_FMCFADDEN",
+      "nombre": "Freida McFadden",
+      "seudonimo": "Freida McFadden (Seudónimo literario)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 368,
+      "ano_primera_publicacion": 2024,
+      "fecha_edicion": "06-06-2024",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Thriller Psicológico"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788466376822"
+  },
+  {
+    "codigo_libro": "ESP_036",
+    "isbn": "9788466376228",
+    "isbn_13": "9788466376228",
+    "isbn_10": null,
+    "titulo": "El recluso",
+    "subtitulo": "Novela de suspense psicológico",
+    "portada_url_hd": "https://books.google.com/books/content?vid=ISBN9788466376228&printsec=frontcover&img=1&zoom=3",
+    "portada_local_path": "portadas\\ESP_036_9788466376228.jpg",
+    "descripcion": "Brooke Sullivan acepta un puesto de enfermera en una prisión de máxima seguridad, donde cumple condena el hombre que intentó matarla hace once años.",
+    "categoria": {
+      "categoria_principal": "Thriller Psicológico",
+      "todas_categorias": [
+        "Thriller Psicológico",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_THRILLER"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_SUMA",
+      "nombre": "Suma de Letras",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_FMCFADDEN",
+      "nombre": "Freida McFadden",
+      "seudonimo": "Freida McFadden (Seudónimo literario)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 368,
+      "ano_primera_publicacion": 2024,
+      "fecha_edicion": "18-01-2024",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Thriller Psicológico"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788466376228"
+  },
+  {
+    "codigo_libro": "ESP_037",
+    "isbn": "9788420435534",
+    "isbn_13": "9788420435534",
+    "isbn_10": null,
+    "titulo": "La paciente silenciosa",
+    "subtitulo": "Novela de intriga psicológica",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/34/9788420435534.jpg",
+    "portada_local_path": "portadas\\ESP_037_9788420435534.jpg",
+    "descripcion": "Alicia Berenson, una pintora de éxito, dispara cinco tiros en la cabeza a su marido y nunca más vuelve a hablar una sola palabra. Un psicoterapeuta forense está obsesionado con descubrir por qué.",
+    "categoria": {
+      "categoria_principal": "Thriller Psicológico",
+      "todas_categorias": [
+        "Thriller Psicológico",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_THRILLER"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_ALFAGUARA",
+      "nombre": "Alfaguara",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_AMICHAELIDES",
+      "nombre": "Alex Michaelides",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Reino Unido / Chipre"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 400,
+      "ano_primera_publicacion": 2019,
+      "fecha_edicion": "12-09-2019",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Thriller Psicológico"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788420435534"
+  },
+  {
+    "codigo_libro": "ESP_038",
+    "isbn": "9788420476483",
+    "isbn_13": "9788420476483",
+    "isbn_10": null,
+    "titulo": "La furia",
+    "subtitulo": "Novela de misterio",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/83/9788420476483.jpg",
+    "portada_local_path": "portadas\\ESP_038_9788420476483.jpg",
+    "descripcion": "Una exestrella de cine invita a sus amigos más íntimos a su isla privada griega. Una noche estalla una tormenta y uno de los invitados aparece asesinado.",
+    "categoria": {
+      "categoria_principal": "Misterio / Novela de Enigma",
+      "todas_categorias": [
+        "Misterio / Novela de Enigma",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_THRILLER"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_ALFAGUARA",
+      "nombre": "Alfaguara",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_AMICHAELIDES",
+      "nombre": "Alex Michaelides",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Reino Unido / Chipre"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 336,
+      "ano_primera_publicacion": 2024,
+      "fecha_edicion": "11-01-2024",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Misterio / Novela de Enigma"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788420476483"
+  },
+  {
+    "codigo_libro": "ESP_039",
+    "isbn": "9788420433141",
+    "isbn_13": "9788420433141",
+    "isbn_10": null,
+    "titulo": "La novia gitana",
+    "subtitulo": "Serie Inspectora Elena Blanco 1",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/41/9788420433141.jpg",
+    "portada_local_path": "portadas\\ESP_039_9788420433141.jpg",
+    "descripcion": "Susana Macaya desaparece tras su fiesta de despedida de soltera y es asesinada siguiendo un macabro ritual, idéntico al que sufrió su hermana siete años antes.",
+    "categoria": {
+      "categoria_principal": "Novela Negra / Policiaca",
+      "todas_categorias": [
+        "Novela Negra / Policiaca",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_THRILLER"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_ALFAGUARA",
+      "nombre": "Alfaguara",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_CMOLA",
+      "nombre": "Carmen Mola",
+      "seudonimo": "Jorge Díaz, Agustín Martínez y Antonio Mercero",
+      "nacionalidad": "España"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 408,
+      "ano_primera_publicacion": 2018,
+      "fecha_edicion": "17-05-2018",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Novela Negra / Policiaca"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788420433141"
+  },
+  {
+    "codigo_libro": "ESP_040",
+    "isbn": "9788408249832",
+    "isbn_13": "9788408249832",
+    "isbn_10": null,
+    "titulo": "La bestia",
+    "subtitulo": "Premio Planeta 2021",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/32/9788408249832.jpg",
+    "portada_local_path": "portadas\\ESP_040_9788408249832.jpg",
+    "descripcion": "Madrid, 1834. Una terrible epidemia de cólera azota la ciudad mientras una criatura invisible apodada la Bestia despedaza a niñas de los suburbios.",
+    "categoria": {
+      "categoria_principal": "Thriller Histórico",
+      "todas_categorias": [
+        "Thriller Histórico",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_THRILLER"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_PLANETA",
+      "nombre": "Editorial Planeta",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_CMOLA",
+      "nombre": "Carmen Mola",
+      "seudonimo": "Jorge Díaz, Agustín Martínez y Antonio Mercero",
+      "nacionalidad": "España"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 544,
+      "ano_primera_publicacion": 2021,
+      "fecha_edicion": "04-11-2021",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa dura con sobrecubierta",
+      "clasificacion_thematic": "Thriller Histórico"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788408249832"
+  },
+  {
+    "codigo_libro": "ESP_041",
+    "isbn": "9788408292838",
+    "isbn_13": "9788408292838",
+    "isbn_10": null,
+    "titulo": "El clan",
+    "subtitulo": "Serie Inspectora Elena Blanco 5",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/38/9788408292838.jpg",
+    "portada_local_path": "portadas\\ESP_041_9788408292838.jpg",
+    "descripcion": "El desenlace definitivo de la saga de Elena Blanco, enfrentada a una red criminal internacional de jueces, empresarios y políticos de máximo nivel.",
+    "categoria": {
+      "categoria_principal": "Novela Negra / Thriller",
+      "todas_categorias": [
+        "Novela Negra / Thriller",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_THRILLER"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_PLANETA",
+      "nombre": "Editorial Planeta",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_CMOLA",
+      "nombre": "Carmen Mola",
+      "seudonimo": "Jorge Díaz, Agustín Martínez y Antonio Mercero",
+      "nacionalidad": "España"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 480,
+      "ano_primera_publicacion": 2024,
+      "fecha_edicion": "10-09-2024",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa dura con sobrecubierta",
+      "clasificacion_thematic": "Novela Negra / Thriller"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788408292838"
+  },
+  {
+    "codigo_libro": "ESP_042",
+    "isbn": "9788420477121",
+    "isbn_13": "9788420477121",
+    "isbn_10": null,
+    "titulo": "Un animal salvaje",
+    "subtitulo": "Novela de suspense",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/21/9788420477121.jpg",
+    "portada_local_path": "portadas\\ESP_042_9788420477121.jpg",
+    "descripcion": "Un meticuloso atraco a una joyería de Ginebra desencadena una serie de revelaciones sobre la vida oculta de dos matrimonios de clase alta aparentemente intachables.",
+    "categoria": {
+      "categoria_principal": "Thriller de Robo y Suspense",
+      "todas_categorias": [
+        "Thriller de Robo y Suspense",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_THRILLER"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_ALFAGUARA",
+      "nombre": "Alfaguara",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_JDICKER",
+      "nombre": "Joël Dicker",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Suiza"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 512,
+      "ano_primera_publicacion": 2024,
+      "fecha_edicion": "04-04-2024",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Thriller de Robo y Suspense"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788420477121"
+  },
+  {
+    "codigo_libro": "ESP_043",
+    "isbn": "9788408226055",
+    "isbn_13": "9788408226055",
+    "isbn_10": null,
+    "titulo": "Asesinato para principiantes",
+    "subtitulo": "Trilogía Pip Fitz-Amobi 1",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/55/9788408226055.jpg",
+    "portada_local_path": "portadas\\ESP_043_9788408226055.jpg",
+    "descripcion": "Hace cinco años, la estudiante Andie Bell fue asesinada por su novio Sal Singh. Pip decide reabrir el caso como su trabajo de fin de curso convencida de que el verdadero asesino sigue libre.",
+    "categoria": {
+      "categoria_principal": "Misterio Juvenil / True Crime",
+      "todas_categorias": [
+        "Misterio Juvenil / True Crime",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_MISTERIO"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_CROSSBOOKS",
+      "nombre": "Crossbooks",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_HJACKSON",
+      "nombre": "Holly Jackson",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Reino Unido"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 448,
+      "ano_primera_publicacion": 2020,
+      "fecha_edicion": "01-09-2020",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Misterio Juvenil / True Crime"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788408226055"
+  },
+  {
+    "codigo_libro": "ESP_044",
+    "isbn": "9788416517275",
+    "isbn_13": "9788416517275",
+    "isbn_10": null,
+    "titulo": "Los siete maridos de Evelyn Hugo",
+    "subtitulo": "Novela de drama y romance",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/75/9788416517275.jpg",
+    "portada_local_path": "portadas\\ESP_044_9788416517275.jpg",
+    "descripcion": "El legendario icono de Hollywood Evelyn Hugo decide contar por fin la verdad sobre su glamurosa y escandalosa vida, eligiendo para ello a una desconocida periodista llamada Monique Grant.",
+    "categoria": {
+      "categoria_principal": "Ficción Histórica / Romance",
+      "todas_categorias": [
+        "Ficción Histórica / Romance",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_ROMANCE"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_UMBRIEL",
+      "nombre": "Umbriel",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_TJREID",
+      "nombre": "Taylor Jenkins Reid",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 384,
+      "ano_primera_publicacion": 2020,
+      "fecha_edicion": "14-07-2020",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Ficción Histórica / Romance"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788416517275"
+  },
+  {
+    "codigo_libro": "ESP_045",
+    "isbn": "9788416517404",
+    "isbn_13": "9788416517404",
+    "isbn_10": null,
+    "titulo": "Todos quieren a Daisy Jones",
+    "subtitulo": "Novela musical y romance",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/04/9788416517404.jpg",
+    "portada_local_path": "portadas\\ESP_045_9788416517404.jpg",
+    "descripcion": "La historia del meteórico ascenso y la estrepitosa caída de una legendaria banda de rock de los años setenta contada en primera persona a través de entrevistas exclusivas.",
+    "categoria": {
+      "categoria_principal": "Ficción Contemporánea / Música",
+      "todas_categorias": [
+        "Ficción Contemporánea / Música",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_ROMANCE"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_UMBRIEL",
+      "nombre": "Umbriel",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_TJREID",
+      "nombre": "Taylor Jenkins Reid",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 368,
+      "ano_primera_publicacion": 2021,
+      "fecha_edicion": "18-05-2021",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Ficción Contemporánea / Música"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788416517404"
+  },
+  {
+    "codigo_libro": "ESP_046",
+    "isbn": "9788408257493",
+    "isbn_13": "9788408257493",
+    "isbn_10": null,
+    "titulo": "Romper el círculo",
+    "subtitulo": "It Ends With Us",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/93/9788408257493.jpg",
+    "portada_local_path": "portadas\\ESP_046_9788408257493.jpg",
+    "descripcion": "Lily no siempre lo ha tenido fácil, pero su vida da un vuelco cuando conoce a Ryle Kincaid, un neurocirujano brillante. Cuando su primer amor reaparece, el pasado pondrá todo en peligro.",
+    "categoria": {
+      "categoria_principal": "Romance Contemporáneo / Drama",
+      "todas_categorias": [
+        "Romance Contemporáneo / Drama",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_ROMANCE"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_PLANETA",
+      "nombre": "Editorial Planeta",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_CHOOVER",
+      "nombre": "Colleen Hoover",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 400,
+      "ano_primera_publicacion": 2022,
+      "fecha_edicion": "13-04-2022",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Romance Contemporáneo / Drama"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788408257493"
+  },
+  {
+    "codigo_libro": "ESP_047",
+    "isbn": "9788408267195",
+    "isbn_13": "9788408267195",
+    "isbn_10": null,
+    "titulo": "Volver a empezar",
+    "subtitulo": "It Starts with Us",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/95/9788408267195.jpg",
+    "portada_local_path": "portadas\\ESP_047_9788408267195.jpg",
+    "descripcion": "La esperada continuación de Romper el círculo contada desde la perspectiva de Atlas Corrigan y Lily Bloom mientras intentan construir una relación duradera.",
+    "categoria": {
+      "categoria_principal": "Romance Contemporáneo",
+      "todas_categorias": [
+        "Romance Contemporáneo",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_ROMANCE"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_PLANETA",
+      "nombre": "Editorial Planeta",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_CHOOVER",
+      "nombre": "Colleen Hoover",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 384,
+      "ano_primera_publicacion": 2023,
+      "fecha_edicion": "11-01-2023",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Romance Contemporáneo"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788408267195"
+  },
+  {
+    "codigo_libro": "ESP_048",
+    "isbn": "9788408263159",
+    "isbn_13": "9788408263159",
+    "isbn_10": null,
+    "titulo": "Verity: La sombra de un engaño",
+    "subtitulo": "Thriller Romántico",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/59/9788408263159.jpg",
+    "portada_local_path": "portadas\\ESP_048_9788408263159.jpg",
+    "descripcion": "Lowen Ashleigh es contratada para terminar los libros de Verity Crawford, una autora superventas incapacitada. Al ordenar sus notas, encuentra un manuscrito autobiográfico escalofriante.",
+    "categoria": {
+      "categoria_principal": "Thriller Psicológico / Romance",
+      "todas_categorias": [
+        "Thriller Psicológico / Romance",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_THRILLER"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_PLANETA",
+      "nombre": "Editorial Planeta",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_CHOOVER",
+      "nombre": "Colleen Hoover",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 368,
+      "ano_primera_publicacion": 2022,
+      "fecha_edicion": "05-10-2022",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Thriller Psicológico / Romance"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788408263159"
+  },
+  {
+    "codigo_libro": "ESP_049",
+    "isbn": "9788417854614",
+    "isbn_13": "9788417854614",
+    "isbn_10": null,
+    "titulo": "La hipótesis del amor",
+    "subtitulo": "Comedia Romántica",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/14/9788417854614.jpg",
+    "portada_local_path": "portadas\\ESP_049_9788417854614.jpg",
+    "descripcion": "Olive Smith, una estudiante de doctorado en biología, finge una relación falsa besando impulsivamente al primer hombre que encuentra: el profesor más temido del campus, Adam Carlsen.",
+    "categoria": {
+      "categoria_principal": "Comedia Romántica / STEM Romance",
+      "todas_categorias": [
+        "Comedia Romántica / STEM Romance",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_ROMANCE"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_CONTRALUZ",
+      "nombre": "Contraluz",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_AHAZELWOOD",
+      "nombre": "Ali Hazelwood",
+      "seudonimo": "Ali Hazelwood (Seudónimo literario)",
+      "nacionalidad": "Italia / Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 480,
+      "ano_primera_publicacion": 2022,
+      "fecha_edicion": "02-06-2022",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Comedia Romántica / STEM Romance"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788417854614"
+  },
+  {
+    "codigo_libro": "ESP_050",
+    "isbn": "9788417854744",
+    "isbn_13": "9788417854744",
+    "isbn_10": null,
+    "titulo": "La química del amor",
+    "subtitulo": "Novela romántica",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/44/9788417854744.jpg",
+    "portada_local_path": "portadas\\ESP_050_9788417854744.jpg",
+    "descripcion": "Bee Königswasser lidera un proyecto de neuroingeniería para la NASA, pero su archienemigo de posgrado, Levi Ward, es asignado como su colíder de laboratorio.",
+    "categoria": {
+      "categoria_principal": "Comedia Romántica / STEM Romance",
+      "todas_categorias": [
+        "Comedia Romántica / STEM Romance",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_ROMANCE"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_CONTRALUZ",
+      "nombre": "Contraluz",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_AHAZELWOOD",
+      "nombre": "Ali Hazelwood",
+      "seudonimo": "Ali Hazelwood (Seudónimo literario)",
+      "nacionalidad": "Italia / Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 432,
+      "ano_primera_publicacion": 2022,
+      "fecha_edicion": "10-11-2022",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Comedia Romántica / STEM Romance"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788417854744"
+  },
+  {
+    "codigo_libro": "ESP_051",
+    "isbn": "9788408255147",
+    "isbn_13": "9788408255147",
+    "isbn_10": null,
+    "titulo": "El mapa de los anhelos",
+    "subtitulo": "Novela emocional",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/47/9788408255147.jpg",
+    "portada_local_path": "portadas\\ESP_051_9788408255147.jpg",
+    "descripcion": "Grace Peterson descubre tras la muerte de su hermana un juego de pistas que la llevará a conectar con Will Tucker y recorrer un viaje para sanar el corazón.",
+    "categoria": {
+      "categoria_principal": "Romance Emocional Contemporáneo",
+      "todas_categorias": [
+        "Romance Emocional Contemporáneo",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_ROMANCE"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_PLANETA",
+      "nombre": "Editorial Planeta",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_AKELLEN",
+      "nombre": "Alice Kellen",
+      "seudonimo": "Silvia Hervás (Seudónimo Alice Kellen)",
+      "nacionalidad": "España"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 496,
+      "ano_primera_publicacion": 2022,
+      "fecha_edicion": "02-03-2022",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Romance Emocional Contemporáneo"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788408255147"
+  },
+  {
+    "codigo_libro": "ESP_052",
+    "isbn": "9788408204688",
+    "isbn_13": "9788408204688",
+    "isbn_10": null,
+    "titulo": "Todo lo que nunca fuimos",
+    "subtitulo": "Deja que ocurra 1",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/88/9788408204688.jpg",
+    "portada_local_path": "portadas\\ESP_052_9788408204688.jpg",
+    "descripcion": "Leah está rota tras la muerte de sus padres en un accidente. Axel, el mejor amigo de su hermano mayor, acepta acogerla en su casa junto al mar para ayudarla a volver a pintar.",
+    "categoria": {
+      "categoria_principal": "Romance Contemporáneo",
+      "todas_categorias": [
+        "Romance Contemporáneo",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_ROMANCE"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_PLANETA",
+      "nombre": "Editorial Planeta",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_AKELLEN",
+      "nombre": "Alice Kellen",
+      "seudonimo": "Silvia Hervás (Seudónimo Alice Kellen)",
+      "nacionalidad": "España"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 352,
+      "ano_primera_publicacion": 2019,
+      "fecha_edicion": "12-02-2019",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Romance Contemporáneo"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788408204688"
+  },
+  {
+    "codigo_libro": "ESP_053",
+    "isbn": "9788408221449",
+    "isbn_13": "9788408221449",
+    "isbn_10": null,
+    "titulo": "Nosotros en la luna",
+    "subtitulo": "Novela romántica",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/49/9788408221449.jpg",
+    "portada_local_path": "portadas\\ESP_053_9788408221449.jpg",
+    "descripcion": "Una noche en París bajo la lluvia une a Ginger y Rhys. A pesar de la distancia y de vidas incompatibles, ambos continúan compartiendo correos nocturnos sobre la luna y los sueños.",
+    "categoria": {
+      "categoria_principal": "Romance Contemporáneo",
+      "todas_categorias": [
+        "Romance Contemporáneo",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_ROMANCE"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_PLANETA",
+      "nombre": "Editorial Planeta",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_AKELLEN",
+      "nombre": "Alice Kellen",
+      "seudonimo": "Silvia Hervás (Seudónimo Alice Kellen)",
+      "nacionalidad": "España"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 480,
+      "ano_primera_publicacion": 2020,
+      "fecha_edicion": "28-01-2020",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Romance Contemporáneo"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788408221449"
+  },
+  {
+    "codigo_libro": "ESP_054",
+    "isbn": "9788418045905",
+    "isbn_13": "9788418045905",
+    "isbn_10": null,
+    "titulo": "Twisted Love",
+    "subtitulo": "Saga Twisted 1",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/05/9788418045905.jpg",
+    "portada_local_path": "portadas\\ESP_054_9788418045905.jpg",
+    "descripcion": "Alex Volkov es un diablo bendecido con una cara de ángel y maldito con un pasado que no puede olvidar. Ava Chen es un espíritu libre que jamás debería cruzarse en su camino.",
+    "categoria": {
+      "categoria_principal": "Dark Romance / Enemigos a Amantes",
+      "todas_categorias": [
+        "Dark Romance / Enemigos a Amantes",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_DARKROMANCE"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_CROSSBOOKS",
+      "nombre": "Crossbooks",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_AHUANG",
+      "nombre": "Ana Huang",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 384,
+      "ano_primera_publicacion": 2022,
+      "fecha_edicion": "19-10-2022",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Dark Romance / Enemigos a Amantes"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788418045905"
+  },
+  {
+    "codigo_libro": "ESP_055",
+    "isbn": "9788418045912",
+    "isbn_13": "9788418045912",
+    "isbn_10": null,
+    "titulo": "Twisted Games",
+    "subtitulo": "Saga Twisted 2",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/12/9788418045912.jpg",
+    "portada_local_path": "portadas\\ESP_055_9788418045912.jpg",
+    "descripcion": "Rhys Larsen es un guardaespaldas de élite con dos reglas inquebrantables: proteger a sus clientes y jamás involucrarse emocionalmente. Hasta que conoce a la princesa Bridget von Ascheberg.",
+    "categoria": {
+      "categoria_principal": "Romance / Guardaespaldas y Realeza",
+      "todas_categorias": [
+        "Romance / Guardaespaldas y Realeza",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_DARKROMANCE"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_CROSSBOOKS",
+      "nombre": "Crossbooks",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_AHUANG",
+      "nombre": "Ana Huang",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 448,
+      "ano_primera_publicacion": 2023,
+      "fecha_edicion": "08-02-2023",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Romance / Guardaespaldas y Realeza"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788418045912"
+  },
+  {
+    "codigo_libro": "ESP_056",
+    "isbn": "9788466679294",
+    "isbn_13": "9788466679294",
+    "isbn_10": null,
+    "titulo": "Rompehielos",
+    "subtitulo": "Icebreaker (Saga Maple Hills 1)",
+    "portada_url_hd": "https://books.google.com/books/content?vid=ISBN9788466679294&printsec=frontcover&img=1&zoom=3",
+    "portada_local_path": "portadas\\ESP_056_9788466679294.jpg",
+    "descripcion": "Anastasia Allen es una patinadora artística de élite. Nate Hawkins es el capitán del equipo de hockey sobre hielo. Cuando deben compartir la misma pista de patinaje, surge una tensión eléctrica.",
+    "categoria": {
+      "categoria_principal": "Romance Deportivo / Hockey",
+      "todas_categorias": [
+        "Romance Deportivo / Hockey",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_ROMANCE"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_BRUGUERA",
+      "nombre": "Bruguera",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_HGRACE",
+      "nombre": "Hannah Grace",
+      "seudonimo": "Hannah Grace",
+      "nacionalidad": "Reino Unido"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 448,
+      "ano_primera_publicacion": 2023,
+      "fecha_edicion": "04-05-2023",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Romance Deportivo / Hockey"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788466679294"
+  },
+  {
+    "codigo_libro": "ESP_057",
+    "isbn": "9788427218673",
+    "isbn_13": "9788427218673",
+    "isbn_10": null,
+    "titulo": "Rojo, blanco y sangre azul",
+    "subtitulo": "Comedia Romántica",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/73/9788427218673.jpg",
+    "portada_local_path": "portadas\\ESP_057_9788427218673.jpg",
+    "descripcion": "Alex Claremont-Diaz, el primer hijo de Estados Unidos, tiene un altercado público con el príncipe Henry de Gran Bretaña. Para evitar un incidente diplomático, fingen una tregua que derivará en algo más.",
+    "categoria": {
+      "categoria_principal": "Romance LGBTQ+ / Realeza",
+      "todas_categorias": [
+        "Romance LGBTQ+ / Realeza",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_ROMANCE"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_MOLINO",
+      "nombre": "Molino",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_CMCQUISTON",
+      "nombre": "Casey McQuiston",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 496,
+      "ano_primera_publicacion": 2019,
+      "fecha_edicion": "17-10-2019",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Romance LGBTQ+ / Realeza"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788427218673"
+  },
+  {
+    "codigo_libro": "ESP_058",
+    "isbn": "9788418057281",
+    "isbn_13": "9788418057281",
+    "isbn_10": null,
+    "titulo": "Antes de diciembre",
+    "subtitulo": "Meses a tu lado 1",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/81/9788418057281.jpg",
+    "portada_local_path": "portadas\\ESP_058_9788418057281.jpg",
+    "descripcion": "Para Jenna Brown, su primer año de universidad suponía un reto. Una relación a distancia con su novio y una nueva ciudad la llevan a conocer al mejor amigo del novio de su compañera: Jack Ross.",
+    "categoria": {
+      "categoria_principal": "Romance Juvenil / New Adult",
+      "todas_categorias": [
+        "Romance Juvenil / New Adult",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_ROMANCE"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_MONTENA",
+      "nombre": "Montena",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_JMARCUS",
+      "nombre": "Joana Marcus",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "España"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 496,
+      "ano_primera_publicacion": 2021,
+      "fecha_edicion": "11-11-2021",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Romance Juvenil / New Adult"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788418057281"
+  },
+  {
+    "codigo_libro": "ESP_059",
+    "isbn": "9788418118036",
+    "isbn_13": "9788418118036",
+    "isbn_10": null,
+    "titulo": "Hábitos atómicos",
+    "subtitulo": "Cambios diminutos, resultados extraordinarios",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/36/9788418118036.jpg",
+    "portada_local_path": "portadas\\ESP_059_9788418118036.jpg",
+    "descripcion": "El marco científico y definitivo para mejorar un 1% cada día mediante un sistema basado en cuatro sencillas leyes que transforman las pequeñas decisiones cotidianas.",
+    "categoria": {
+      "categoria_principal": "Desarrollo Personal / Psicología Práctica",
+      "todas_categorias": [
+        "Desarrollo Personal / Psicología Práctica",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_DESARROLLO"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_PAIDOS",
+      "nombre": "Diana México / Paidós",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_JCLEAR",
+      "nombre": "James Clear",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 336,
+      "ano_primera_publicacion": 2020,
+      "fecha_edicion": "08-09-2020",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Desarrollo Personal / Psicología Práctica"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788418118036"
+  },
+  {
+    "codigo_libro": "ESP_060",
+    "isbn": "9788423358892",
+    "isbn_13": "9788423358892",
+    "isbn_10": null,
+    "titulo": "La biblioteca de la medianoche",
+    "subtitulo": "Novela filosófica de vida",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/92/9788423358892.jpg",
+    "portada_local_path": "portadas\\ESP_060_9788423358892.jpg",
+    "descripcion": "Entre la vida y la muerte hay una biblioteca con estanterías infinitas. Cada libro ofrece la oportunidad de probar otra vida que Nora Seed hubiera podido vivir si hubiera elegido distinto.",
+    "categoria": {
+      "categoria_principal": "Ficción Contemporánea / Realismo Mágico",
+      "todas_categorias": [
+        "Ficción Contemporánea / Realismo Mágico",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_FICCION"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_DESTINO",
+      "nombre": "Ediciones Destino",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_MHAIG",
+      "nombre": "Matt Haig",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Reino Unido"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 336,
+      "ano_primera_publicacion": 2021,
+      "fecha_edicion": "24-02-2021",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Ficción Contemporánea / Realismo Mágico"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788423358892"
+  },
+  {
+    "codigo_libro": "ESP_061",
+    "isbn": "9788417860790",
+    "isbn_13": "9788417860790",
+    "isbn_10": null,
+    "titulo": "El infinito en un junco",
+    "subtitulo": "La invención de los libros en el mundo antiguo",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/90/9788417860790.jpg",
+    "portada_local_path": "portadas\\ESP_061_9788417860790.jpg",
+    "descripcion": "Un recorrido fascinante por la historia del libro y los salvadores de palabras en el mundo clásico, desde la legendaria Biblioteca de Alejandría hasta la caída de Roma.",
+    "categoria": {
+      "categoria_principal": "Ensayo Histórico y Literario",
+      "todas_categorias": [
+        "Ensayo Histórico y Literario",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_ENSAYO"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_SIRUELA",
+      "nombre": "Siruela",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_IVALLEJO",
+      "nombre": "Irene Vallejo",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "España"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 452,
+      "ano_primera_publicacion": 2019,
+      "fecha_edicion": "18-09-2019",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa dura con cinta de lectura",
+      "clasificacion_thematic": "Ensayo Histórico y Literario"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788417860790"
+  },
+  {
+    "codigo_libro": "ESP_062",
+    "isbn": "9788433998859",
+    "isbn_13": "9788433998859",
+    "isbn_10": null,
+    "titulo": "Nuestra parte de noche",
+    "subtitulo": "Premio Herralde de Novela",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/59/9788433998859.jpg",
+    "portada_local_path": "portadas\\ESP_062_9788433998859.jpg",
+    "descripcion": "Un padre y un hijo atraviesan Argentina por carretera durante la dictadura militar. Pertenecen a la Orden de la Oscuridad, una sociedad secreta que busca la inmortalidad mediante rituales sangrientos.",
+    "categoria": {
+      "categoria_principal": "Terror Gótico / Novela Literaria",
+      "todas_categorias": [
+        "Terror Gótico / Novela Literaria",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_TERROR"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_ANAGRAMA",
+      "nombre": "Editorial Anagrama",
+      "pais_origen": "Argentina / España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_MENRIQUEZ",
+      "nombre": "Mariana Enriquez",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Argentina"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 672,
+      "ano_primera_publicacion": 2019,
+      "fecha_edicion": "06-11-2019",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Terror Gótico / Novela Literaria"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788433998859"
+  },
+  {
+    "codigo_libro": "ESP_063",
+    "isbn": "9788432242120",
+    "isbn_13": "9788432242120",
+    "isbn_10": null,
+    "titulo": "La mala costumbre",
+    "subtitulo": "Novela contemporánea",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/20/9788432242120.jpg",
+    "portada_local_path": "portadas\\ESP_063_9788432242120.jpg",
+    "descripcion": "La conmovedora historia de una niña atrapada en un cuerpo de niño en el barrio obrero de San Blas en el Madrid de los años ochenta y noventa.",
+    "categoria": {
+      "categoria_principal": "Ficción Literaria Contemporánea",
+      "todas_categorias": [
+        "Ficción Literaria Contemporánea",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_FICCION"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_SEIXBARRAL",
+      "nombre": "Seix Barral",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_ASPORTERO",
+      "nombre": "Alana S. Portero",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "España"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 256,
+      "ano_primera_publicacion": 2023,
+      "fecha_edicion": "03-05-2023",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Ficción Literaria Contemporánea"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788432242120"
+  },
+  {
+    "codigo_libro": "ESP_064",
+    "isbn": "9788466669146",
+    "isbn_13": "9788466669146",
+    "isbn_10": null,
+    "titulo": "Proyecto Hail Mary",
+    "subtitulo": "Novela de ciencia ficción dura",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/46/9788466669146.jpg",
+    "portada_local_path": "portadas\\ESP_064_9788466669146.jpg",
+    "descripcion": "Ryland Grace es el único superviviente de una misión espacial desesperada para salvar a la Tierra de un microorganismo alienígena que devora la energía del Sol.",
+    "categoria": {
+      "categoria_principal": "Ciencia Ficción Dura / Espacial",
+      "todas_categorias": [
+        "Ciencia Ficción Dura / Espacial",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_SCIFI"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_NOVA",
+      "nombre": "Nova",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_AWEIR",
+      "nombre": "Andy Weir",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 624,
+      "ano_primera_publicacion": 2021,
+      "fecha_edicion": "10-06-2021",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Ciencia Ficción Dura / Espacial"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788466669146"
+  },
+  {
+    "codigo_libro": "ESP_065",
+    "isbn": "9788466659734",
+    "isbn_13": "9788466659734",
+    "isbn_10": null,
+    "titulo": "El problema de los tres cuerpos",
+    "subtitulo": "Trilogía de los Tres Cuerpos 1",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/34/9788466659734.jpg",
+    "portada_local_path": "portadas\\ESP_065_9788466659734.jpg",
+    "descripcion": "Durante la Revolución Cultural china, una base militar secreta envía señales al cosmos. Una civilización extraterrestre al borde de la extinción capta el mensaje y planea invadir la Tierra.",
+    "categoria": {
+      "categoria_principal": "Ciencia Ficción Hard / Espacial",
+      "todas_categorias": [
+        "Ciencia Ficción Hard / Espacial",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_SCIFI"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_NOVA",
+      "nombre": "Nova",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_CLIUXIN",
+      "nombre": "Cixin Liu",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "China"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 416,
+      "ano_primera_publicacion": 2016,
+      "fecha_edicion": "15-09-2016",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Ciencia Ficción Hard / Espacial"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788466659734"
+  },
+  {
+    "codigo_libro": "ESP_066",
+    "isbn": "9788401031380",
+    "isbn_13": "9788401031380",
+    "isbn_10": null,
+    "titulo": "Holly",
+    "subtitulo": "Novela de misterio y suspense",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/80/9788401031380.jpg",
+    "portada_local_path": "portadas\\ESP_066_9788401031380.jpg",
+    "descripcion": "La detective privada Holly Gibney se enfrenta a su caso más desgarrador: dos respetables octogenarios profesores ocultan un secreto monstruoso en su sótano.",
+    "categoria": {
+      "categoria_principal": "Thriller / Suspense",
+      "todas_categorias": [
+        "Thriller / Suspense",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_THRILLER"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_PLAZAJANES",
+      "nombre": "Plaza & Janés",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_SKING",
+      "nombre": "Stephen King",
+      "seudonimo": "Richard Bachman",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 624,
+      "ano_primera_publicacion": 2023,
+      "fecha_edicion": "21-09-2023",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa dura con sobrecubierta",
+      "clasificacion_thematic": "Thriller / Suspense"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788401031380"
+  },
+  {
+    "codigo_libro": "ESP_067",
+    "isbn": "9788408163435",
+    "isbn_13": "9788408163435",
+    "isbn_10": null,
+    "titulo": "La sombra del viento",
+    "subtitulo": "El Cementerio de los Libros Olvidados 1",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/35/9788408163435.jpg",
+    "portada_local_path": "portadas\\ESP_067_9788408163435.jpg",
+    "descripcion": "Barcelona, 1945. Un muchacho es conducido por su padre al misterioso Cementerio de los Libros Olvidados, donde elige un libro maldito que cambiará el rumbo de su vida.",
+    "categoria": {
+      "categoria_principal": "Misterio Gótico / Ficción Literaria",
+      "todas_categorias": [
+        "Misterio Gótico / Ficción Literaria",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_FICCION"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_PLANETA",
+      "nombre": "Editorial Planeta",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_CRZAFON",
+      "nombre": "Carlos Ruiz Zafón",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "España"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 576,
+      "ano_primera_publicacion": 2016,
+      "fecha_edicion": "04-10-2016",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa dura ilustrada",
+      "clasificacion_thematic": "Misterio Gótico / Ficción Literaria"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788408163435"
+  },
+  {
+    "codigo_libro": "ESP_068",
+    "isbn": "9788408163381",
+    "isbn_13": "9788408163381",
+    "isbn_10": null,
+    "titulo": "El laberinto de los espíritus",
+    "subtitulo": "El Cementerio de los Libros Olvidados 4",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/81/9788408163381.jpg",
+    "portada_local_path": "portadas\\ESP_068_9788408163381.jpg",
+    "descripcion": "El desenlace apoteósico de la gran saga barcelonesa protagonizado por Alicia Gris, un alma herida guiada por sombras que desentraña el enigma final de la familia Sempere.",
+    "categoria": {
+      "categoria_principal": "Misterio Gótico / Ficción Literaria",
+      "todas_categorias": [
+        "Misterio Gótico / Ficción Literaria",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_FICCION"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_PLANETA",
+      "nombre": "Editorial Planeta",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_CRZAFON",
+      "nombre": "Carlos Ruiz Zafón",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "España"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 928,
+      "ano_primera_publicacion": 2016,
+      "fecha_edicion": "17-11-2016",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa dura con sobrecubierta",
+      "clasificacion_thematic": "Misterio Gótico / Ficción Literaria"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788408163381"
+  },
+  {
+    "codigo_libro": "ESP_069",
+    "isbn": "9788408225584",
+    "isbn_13": "9788408225584",
+    "isbn_10": null,
+    "titulo": "Heartstopper 1: Dos chicos juntos",
+    "subtitulo": "Heartstopper 1",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/84/9788408225584.jpg",
+    "portada_local_path": "portadas\\ESP_069_9788408225584.jpg",
+    "descripcion": "Charlie Spring y Nick Nelson van al mismo instituto pero nunca se habían cruzado hasta que un día les sientan juntos en clase. Pronto se hacen amigos inseparables.",
+    "categoria": {
+      "categoria_principal": "Novela Gráfica / Romance Juvenil LGBTQ+",
+      "todas_categorias": [
+        "Novela Gráfica / Romance Juvenil LGBTQ+",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_ROMANCE"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_CROSSBOOKS",
+      "nombre": "Crossbooks",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_AOSEMAN",
+      "nombre": "Alice Oseman",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Reino Unido"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 288,
+      "ano_primera_publicacion": 2020,
+      "fecha_edicion": "03-03-2020",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda ilustrada",
+      "clasificacion_thematic": "Novela Gráfica / Romance Juvenil LGBTQ+"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788408225584"
+  },
+  {
+    "codigo_libro": "ESP_070",
+    "isbn": "9788408225591",
+    "isbn_13": "9788408225591",
+    "isbn_10": null,
+    "titulo": "Heartstopper 2: Mi persona favorita",
+    "subtitulo": "Heartstopper 2",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/91/9788408225591.jpg",
+    "portada_local_path": "portadas\\ESP_070_9788408225591.jpg",
+    "descripcion": "Nick y Charlie navegan su nueva relación mientras Nick descubre sus verdaderos sentimientos y se enfrenta a dar el paso de salir del armario ante su familia y amigos.",
+    "categoria": {
+      "categoria_principal": "Novela Gráfica / Romance Juvenil LGBTQ+",
+      "todas_categorias": [
+        "Novela Gráfica / Romance Juvenil LGBTQ+",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_ROMANCE"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_CROSSBOOKS",
+      "nombre": "Crossbooks",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_AOSEMAN",
+      "nombre": "Alice Oseman",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Reino Unido"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 320,
+      "ano_primera_publicacion": 2020,
+      "fecha_edicion": "03-03-2020",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda ilustrada",
+      "clasificacion_thematic": "Novela Gráfica / Romance Juvenil LGBTQ+"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788408225591"
+  },
+  {
+    "codigo_libro": "ESP_071",
+    "isbn": "9788408232971",
+    "isbn_13": "9788408232971",
+    "isbn_10": null,
+    "titulo": "Heartstopper 3: Un paso adelante",
+    "subtitulo": "Heartstopper 3",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/71/9788408232971.jpg",
+    "portada_local_path": "portadas\\ESP_071_9788408232971.jpg",
+    "descripcion": "Durante el viaje escolar a París, Nick y Charlie intentan mantener su relación en secreto mientras exploran la ciudad del amor junto a sus mejores amigos.",
+    "categoria": {
+      "categoria_principal": "Novela Gráfica / Romance Juvenil LGBTQ+",
+      "todas_categorias": [
+        "Novela Gráfica / Romance Juvenil LGBTQ+",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_ROMANCE"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_CROSSBOOKS",
+      "nombre": "Crossbooks",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_AOSEMAN",
+      "nombre": "Alice Oseman",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Reino Unido"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 384,
+      "ano_primera_publicacion": 2020,
+      "fecha_edicion": "20-10-2020",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda ilustrada",
+      "clasificacion_thematic": "Novela Gráfica / Romance Juvenil LGBTQ+"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788408232971"
+  },
+  {
+    "codigo_libro": "ESP_072",
+    "isbn": "9788408244196",
+    "isbn_13": "9788408244196",
+    "isbn_10": null,
+    "titulo": "Heartstopper 4: Más que palabras",
+    "subtitulo": "Heartstopper 4",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/96/9788408244196.jpg",
+    "portada_local_path": "portadas\\ESP_072_9788408244196.jpg",
+    "descripcion": "Charlie está listo para decirle a Nick que lo quiere, pero Nick también tiene mucho que decir mientras apoya a Charlie con sus problemas de salud mental.",
+    "categoria": {
+      "categoria_principal": "Novela Gráfica / Romance Juvenil LGBTQ+",
+      "todas_categorias": [
+        "Novela Gráfica / Romance Juvenil LGBTQ+",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_ROMANCE"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_CROSSBOOKS",
+      "nombre": "Crossbooks",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_AOSEMAN",
+      "nombre": "Alice Oseman",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Reino Unido"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 384,
+      "ano_primera_publicacion": 2021,
+      "fecha_edicion": "10-06-2021",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda ilustrada",
+      "clasificacion_thematic": "Novela Gráfica / Romance Juvenil LGBTQ+"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788408244196"
+  },
+  {
+    "codigo_libro": "ESP_073",
+    "isbn": "9788417517243",
+    "isbn_13": "9788417517243",
+    "isbn_10": null,
+    "titulo": "Gente normal",
+    "subtitulo": "Novela de amor y juventud",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/43/9788417517243.jpg",
+    "portada_local_path": "portadas\\ESP_073_9788417517243.jpg",
+    "descripcion": "Marianne y Connell van al mismo instituto en un pequeño pueblo de Irlanda. En el colegio fingen no conocerse, pero entre ellos surge una conexión profunda y compleja.",
+    "categoria": {
+      "categoria_principal": "Ficción Literaria Contemporánea",
+      "todas_categorias": [
+        "Ficción Literaria Contemporánea",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_FICCION"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_LRH",
+      "nombre": "Literatura Random House",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_SROONEY",
+      "nombre": "Sally Rooney",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Irlanda"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 256,
+      "ano_primera_publicacion": 2019,
+      "fecha_edicion": "17-10-2019",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Ficción Literaria Contemporánea"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788417517243"
+  },
+  {
+    "codigo_libro": "ESP_074",
+    "isbn": "9788417517595",
+    "isbn_13": "9788417517595",
+    "isbn_10": null,
+    "titulo": "Dónde estás, mundo bello",
+    "subtitulo": "Novela contemporánea",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/95/9788417517595.jpg",
+    "portada_local_path": "portadas\\ESP_074_9788417517595.jpg",
+    "descripcion": "Dos amigas que se acercan a la treintena en distintas ciudades se intercambian correos electrónicos sobre el arte, la fe, la ecología y sus complicadas vidas sentimentales.",
+    "categoria": {
+      "categoria_principal": "Ficción Literaria Contemporánea",
+      "todas_categorias": [
+        "Ficción Literaria Contemporánea",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_FICCION"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_LRH",
+      "nombre": "Literatura Random House",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_SROONEY",
+      "nombre": "Sally Rooney",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Irlanda"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 320,
+      "ano_primera_publicacion": 2021,
+      "fecha_edicion": "09-09-2021",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Ficción Literaria Contemporánea"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788417517595"
+  },
+  {
+    "codigo_libro": "ESP_075",
+    "isbn": "9788418057397",
+    "isbn_13": "9788418057397",
+    "isbn_10": null,
+    "titulo": "Después de diciembre",
+    "subtitulo": "Meses a tu lado 2",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/97/9788418057397.jpg",
+    "portada_local_path": "portadas\\ESP_075_9788418057397.jpg",
+    "descripcion": "El tiempo pasa y Jenna intenta rehacer su vida. Pero reencontrarse con Jack Ross removerá todos los recuerdos y sentimientos que creía haber dejado atrás.",
+    "categoria": {
+      "categoria_principal": "Romance Juvenil / New Adult",
+      "todas_categorias": [
+        "Romance Juvenil / New Adult",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_ROMANCE"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_MONTENA",
+      "nombre": "Montena",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_JMARCUS",
+      "nombre": "Joana Marcus",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "España"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 496,
+      "ano_primera_publicacion": 2022,
+      "fecha_edicion": "03-03-2022",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Romance Juvenil / New Adult"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788418057397"
+  },
+  {
+    "codigo_libro": "ESP_076",
+    "isbn": "9788418057779",
+    "isbn_13": "9788418057779",
+    "isbn_10": null,
+    "titulo": "Tres meses",
+    "subtitulo": "Meses a tu lado 3",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/79/9788418057779.jpg",
+    "portada_local_path": "portadas\\ESP_076_9788418057779.jpg",
+    "descripcion": "La historia contada desde la perspectiva de Jack Ross durante los tres meses que lo cambiaron todo, descubriendo sus miedos, inseguridades y su amor incondicional.",
+    "categoria": {
+      "categoria_principal": "Romance Juvenil / New Adult",
+      "todas_categorias": [
+        "Romance Juvenil / New Adult",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_ROMANCE"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_MONTENA",
+      "nombre": "Montena",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_JMARCUS",
+      "nombre": "Joana Marcus",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "España"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 528,
+      "ano_primera_publicacion": 2023,
+      "fecha_edicion": "02-03-2023",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Romance Juvenil / New Adult"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788418057779"
+  },
+  {
+    "codigo_libro": "ESP_077",
+    "isbn": "9788419650009",
+    "isbn_13": "9788419650009",
+    "isbn_10": null,
+    "titulo": "Las luces de febrero",
+    "subtitulo": "Meses a tu lado 4",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/09/9788419650009.jpg",
+    "portada_local_path": "portadas\\ESP_077_9788419650009.jpg",
+    "descripcion": "El broche de oro a la saga Meses a tu lado, donde Jenna y Ross deberán tomar las decisiones más importantes de sus vidas sobre el futuro y el amor.",
+    "categoria": {
+      "categoria_principal": "Romance Juvenil / New Adult",
+      "todas_categorias": [
+        "Romance Juvenil / New Adult",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_ROMANCE"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_MONTENA",
+      "nombre": "Montena",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_JMARCUS",
+      "nombre": "Joana Marcus",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "España"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 560,
+      "ano_primera_publicacion": 2023,
+      "fecha_edicion": "23-11-2023",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Romance Juvenil / New Adult"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788419650009"
+  },
+  {
+    "codigo_libro": "ESP_078",
+    "isbn": "9788418057120",
+    "isbn_13": "9788418057120",
+    "isbn_10": null,
+    "titulo": "Boulevard",
+    "subtitulo": "Libro 1",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/20/9788418057120.jpg",
+    "portada_local_path": "portadas\\ESP_078_9788418057120.jpg",
+    "descripcion": "Luke Howland y Hasley Weigel son dos polos opuestos. Entre silencios compartidos y un boulevard de sueños rotos, tejen una historia inolvidable.",
+    "categoria": {
+      "categoria_principal": "Romance Juvenil / Drama",
+      "todas_categorias": [
+        "Romance Juvenil / Drama",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_ROMANCE"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_MONTENA",
+      "nombre": "Montena",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_FMSALVADOR",
+      "nombre": "Flor M. Salvador",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "México"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 368,
+      "ano_primera_publicacion": 2021,
+      "fecha_edicion": "10-06-2021",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Romance Juvenil / Drama"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788418057120"
+  },
+  {
+    "codigo_libro": "ESP_079",
+    "isbn": "9788408268574",
+    "isbn_13": "9788408268574",
+    "isbn_10": null,
+    "titulo": "Donde todo brilla",
+    "subtitulo": "Novela romántica",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/74/9788408268574.jpg",
+    "portada_local_path": "portadas\\ESP_079_9788408268574.jpg",
+    "descripcion": "Nicki y River crecieron juntos en un pueblo pesquero de Maine. A medida que crecen, sus caminos divergen hasta que el brillo del pasado los llama de vuelta.",
+    "categoria": {
+      "categoria_principal": "Romance Contemporáneo",
+      "todas_categorias": [
+        "Romance Contemporáneo",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_ROMANCE"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_PLANETA",
+      "nombre": "Editorial Planeta",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_AKELLEN",
+      "nombre": "Alice Kellen",
+      "seudonimo": "Silvia Hervás (Seudónimo Alice Kellen)",
+      "nacionalidad": "España"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 544,
+      "ano_primera_publicacion": 2023,
+      "fecha_edicion": "01-03-2023",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Romance Contemporáneo"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788408268574"
+  },
+  {
+    "codigo_libro": "ESP_080",
+    "isbn": "9788408263142",
+    "isbn_13": "9788408263142",
+    "isbn_10": null,
+    "titulo": "La teoría de los archipiélagos",
+    "subtitulo": "Novela literaria",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/42/9788408263142.jpg",
+    "portada_local_path": "portadas\\ESP_080_9788408263142.jpg",
+    "descripcion": "Martín y Cora son como dos islas que alguna vez estuvieron unidas bajo el mar. Un reencuentro en la vejez que reflexiona sobre el amor, la memoria y el paso del tiempo.",
+    "categoria": {
+      "categoria_principal": "Ficción Literaria y Emocional",
+      "todas_categorias": [
+        "Ficción Literaria y Emocional",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_ROMANCE"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_PLANETA",
+      "nombre": "Editorial Planeta",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_AKELLEN",
+      "nombre": "Alice Kellen",
+      "seudonimo": "Silvia Hervás (Seudónimo Alice Kellen)",
+      "nacionalidad": "España"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 288,
+      "ano_primera_publicacion": 2022,
+      "fecha_edicion": "05-10-2022",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa dura ilustrada",
+      "clasificacion_thematic": "Ficción Literaria y Emocional"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788408263142"
+  },
+  {
+    "codigo_libro": "ESP_081",
+    "isbn": "9788408226062",
+    "isbn_13": "9788408226062",
+    "isbn_10": null,
+    "titulo": "El chico que dibujaba constelaciones",
+    "subtitulo": "Novela intimista",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/62/9788408226062.jpg",
+    "portada_local_path": "portadas\\ESP_081_9788408226062.jpg",
+    "descripcion": "Valentina recuerda toda una vida compartida con Gabriel en la España de los años sesenta, celebrando las pequeñas cosas que sostienen un matrimonio a lo largo de décadas.",
+    "categoria": {
+      "categoria_principal": "Romance Histórico y Contemporáneo",
+      "todas_categorias": [
+        "Romance Histórico y Contemporáneo",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_ROMANCE"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_PLANETA",
+      "nombre": "Editorial Planeta",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_AKELLEN",
+      "nombre": "Alice Kellen",
+      "seudonimo": "Silvia Hervás (Seudónimo Alice Kellen)",
+      "nacionalidad": "España"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 304,
+      "ano_primera_publicacion": 2020,
+      "fecha_edicion": "16-06-2020",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Romance Histórico y Contemporáneo"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788408226062"
+  },
+  {
+    "codigo_libro": "ESP_082",
+    "isbn": "9788418045950",
+    "isbn_13": "9788418045950",
+    "isbn_10": null,
+    "titulo": "Rey de la ira",
+    "subtitulo": "Serie Pecados 1",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/50/9788418045950.jpg",
+    "portada_local_path": "portadas\\ESP_082_9788418045950.jpg",
+    "descripcion": "Dante Russo es un multimillonario implacable chantajeado para casarse con Vivian Lau, la elegante hija de su nuevo rival en el mundo de los negocios.",
+    "categoria": {
+      "categoria_principal": "Dark Romance / Matrimonio por Conveniencia",
+      "todas_categorias": [
+        "Dark Romance / Matrimonio por Conveniencia",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_DARKROMANCE"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_CROSSBOOKS",
+      "nombre": "Crossbooks",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_AHUANG",
+      "nombre": "Ana Huang",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 416,
+      "ano_primera_publicacion": 2023,
+      "fecha_edicion": "14-06-2023",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Dark Romance / Matrimonio por Conveniencia"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788418045950"
+  },
+  {
+    "codigo_libro": "ESP_083",
+    "isbn": "9788418045929",
+    "isbn_13": "9788418045929",
+    "isbn_10": null,
+    "titulo": "Twisted Hate",
+    "subtitulo": "Saga Twisted 3",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/29/9788418045929.jpg",
+    "portada_local_path": "portadas\\ESP_083_9788418045929.jpg",
+    "descripcion": "Josh Chen y Jules Ambrose no se soportan. Pero cuando una noche de tensión explota entre ellos, pactan una regla: solo sexo, cero ataduras y nada de enamorarse.",
+    "categoria": {
+      "categoria_principal": "Dark Romance / Enemigos con Beneficios",
+      "todas_categorias": [
+        "Dark Romance / Enemigos con Beneficios",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_DARKROMANCE"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_CROSSBOOKS",
+      "nombre": "Crossbooks",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_AHUANG",
+      "nombre": "Ana Huang",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 512,
+      "ano_primera_publicacion": 2023,
+      "fecha_edicion": "19-04-2023",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Dark Romance / Enemigos con Beneficios"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788418045929"
+  },
+  {
+    "codigo_libro": "ESP_084",
+    "isbn": "9788418045936",
+    "isbn_13": "9788418045936",
+    "isbn_10": null,
+    "titulo": "Twisted Lies",
+    "subtitulo": "Saga Twisted 4",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/36/9788418045936.jpg",
+    "portada_local_path": "portadas\\ESP_084_9788418045936.jpg",
+    "descripcion": "Christian Harper es un misterioso caballero y monstruo de traje impecable. Stella Alonso es la dulce vecina de abajo que necesita urgentemente un novio falso.",
+    "categoria": {
+      "categoria_principal": "Dark Romance / Romance Falso",
+      "todas_categorias": [
+        "Dark Romance / Romance Falso",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_DARKROMANCE"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_CROSSBOOKS",
+      "nombre": "Crossbooks",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_AHUANG",
+      "nombre": "Ana Huang",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 576,
+      "ano_primera_publicacion": 2023,
+      "fecha_edicion": "13-09-2023",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Dark Romance / Romance Falso"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788418045936"
+  },
+  {
+    "codigo_libro": "ESP_085",
+    "isbn": "9788466679300",
+    "isbn_13": "9788466679300",
+    "isbn_10": null,
+    "titulo": "Fuego salvaje",
+    "subtitulo": "Wildfire (Saga Maple Hills 2)",
+    "portada_url_hd": "https://books.google.com/books/content?vid=ISBN9788466679300&printsec=frontcover&img=1&zoom=3",
+    "portada_local_path": "portadas\\ESP_085_9788466679300.jpg",
+    "descripcion": "Russ y Aurora tuvieron una intensa aventura de una noche. Meses después, ambos coinciden trabajando como monitores en el mismo campamento de verano.",
+    "categoria": {
+      "categoria_principal": "Romance Contemporáneo",
+      "todas_categorias": [
+        "Romance Contemporáneo",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_ROMANCE"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_BRUGUERA",
+      "nombre": "Bruguera",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_HGRACE",
+      "nombre": "Hannah Grace",
+      "seudonimo": "Hannah Grace",
+      "nacionalidad": "Reino Unido"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 432,
+      "ano_primera_publicacion": 2023,
+      "fecha_edicion": "19-10-2023",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Romance Contemporáneo"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788466679300"
+  },
+  {
+    "codigo_libro": "ESP_086",
+    "isbn": "9788408293248",
+    "isbn_13": "9788408293248",
+    "isbn_10": null,
+    "titulo": "Reckless",
+    "subtitulo": "Trilogía Powerless 2",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/48/9788408293248.jpg",
+    "portada_local_path": "portadas\\ESP_086_9788408293248.jpg",
+    "descripcion": "Tras escapar de las pruebas mortales, Paedyn debe huir por las tierras salvajes mientras Kai, obligado por su deber de ejecutor real, la persigue implacablemente.",
+    "categoria": {
+      "categoria_principal": "Romantasy / Distopía",
+      "todas_categorias": [
+        "Romantasy / Distopía",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_ROMANTASY"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_CROSSBOOKS",
+      "nombre": "Crossbooks",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_LROBERTS",
+      "nombre": "Lauren Roberts",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 544,
+      "ano_primera_publicacion": 2024,
+      "fecha_edicion": "02-10-2024",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Romantasy / Distopía"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788408293248"
+  },
+  {
+    "codigo_libro": "ESP_087",
+    "isbn": "9788408272533",
+    "isbn_13": "9788408272533",
+    "isbn_10": null,
+    "titulo": "A pesar de ti",
+    "subtitulo": "Novela dramática y romance",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/33/9788408272533.jpg",
+    "portada_local_path": "portadas\\ESP_087_9788408272533.jpg",
+    "descripcion": "Morgan y su hija Clara tienen personalidades opuestas. Tras un devastador accidente que revela una traición familiar, ambas deben aprender a comunicarse.",
+    "categoria": {
+      "categoria_principal": "Drama Familiar / Romance",
+      "todas_categorias": [
+        "Drama Familiar / Romance",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_ROMANCE"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_PLANETA",
+      "nombre": "Editorial Planeta",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_CHOOVER",
+      "nombre": "Colleen Hoover",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 432,
+      "ano_primera_publicacion": 2023,
+      "fecha_edicion": "05-04-2023",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Drama Familiar / Romance"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788408272533"
+  },
+  {
+    "codigo_libro": "ESP_088",
+    "isbn": "9788416517619",
+    "isbn_13": "9788416517619",
+    "isbn_10": null,
+    "titulo": "Malibu renace",
+    "subtitulo": "Novela dramática",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/19/9788416517619.jpg",
+    "portada_local_path": "portadas\\ESP_088_9788416517619.jpg",
+    "descripcion": "Agosto de 1983. Cuatro hermanos famosos celebran su fiesta anual de final de verano en Malibú. En el transcurso de veinticuatro horas, secretos saldrán a la luz y la mansión arderá.",
+    "categoria": {
+      "categoria_principal": "Ficción Contemporánea / Drama",
+      "todas_categorias": [
+        "Ficción Contemporánea / Drama",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_ROMANCE"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_UMBRIEL",
+      "nombre": "Umbriel",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_TJREID",
+      "nombre": "Taylor Jenkins Reid",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 416,
+      "ano_primera_publicacion": 2021,
+      "fecha_edicion": "05-10-2021",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Ficción Contemporánea / Drama"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788416517619"
+  },
+  {
+    "codigo_libro": "ESP_089",
+    "isbn": "9788416517923",
+    "isbn_13": "9788416517923",
+    "isbn_10": null,
+    "titulo": "El regreso de Carrie Soto",
+    "subtitulo": "Novela deportiva y superación",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/23/9788416517923.jpg",
+    "portada_local_path": "portadas\\ESP_089_9788416517923.jpg",
+    "descripcion": "Carrie Soto es la mejor tenista que el mundo haya visto. Seis años después de retirarse con veinte títulos de Grand Slam, decide volver con treinta y siete años para un último torneo.",
+    "categoria": {
+      "categoria_principal": "Ficción Contemporánea / Tenis",
+      "todas_categorias": [
+        "Ficción Contemporánea / Tenis",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_ROMANCE"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_UMBRIEL",
+      "nombre": "Umbriel",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_TJREID",
+      "nombre": "Taylor Jenkins Reid",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 416,
+      "ano_primera_publicacion": 2022,
+      "fecha_edicion": "20-09-2022",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Ficción Contemporánea / Tenis"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788416517923"
+  },
+  {
+    "codigo_libro": "ESP_090",
+    "isbn": "9788417854898",
+    "isbn_13": "9788417854898",
+    "isbn_10": null,
+    "titulo": "Jaque mate al amor",
+    "subtitulo": "Love, Theoretically",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/98/9788417854898.jpg",
+    "portada_local_path": "portadas\\ESP_090_9788417854898.jpg",
+    "descripcion": "Elsie Hannaway es una física teórica que compagina la docencia con fingir ser la novia perfecta para ganar un dinero extra. Todo se tuerce cuando el hermano de un cliente resulta ser el físico experimental que arruinó su campo.",
+    "categoria": {
+      "categoria_principal": "Comedia Romántica / STEM Romance",
+      "todas_categorias": [
+        "Comedia Romántica / STEM Romance",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_ROMANCE"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_CONTRALUZ",
+      "nombre": "Contraluz",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_AHAZELWOOD",
+      "nombre": "Ali Hazelwood",
+      "seudonimo": "Ali Hazelwood (Seudónimo literario)",
+      "nacionalidad": "Italia / Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 448,
+      "ano_primera_publicacion": 2023,
+      "fecha_edicion": "14-09-2023",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Comedia Romántica / STEM Romance"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788417854898"
+  },
+  {
+    "codigo_libro": "ESP_091",
+    "isbn": "9788417854973",
+    "isbn_13": "9788417854973",
+    "isbn_10": null,
+    "titulo": "Novia",
+    "subtitulo": "Bride",
+    "portada_url_hd": "https://books.google.com/books/content?vid=ISBN9788417854973&printsec=frontcover&img=1&zoom=3",
+    "portada_local_path": "portadas\\ESP_091_9788417854973.jpg",
+    "descripcion": "Misery Lark, la hija marginada del vampiro más influyente del suroeste, es ofrecida en un matrimonio de conveniencia al líder alfa de la manada de licántropos rival.",
+    "categoria": {
+      "categoria_principal": "Paranormal Romance / Vampiros y Hombres Lobo",
+      "todas_categorias": [
+        "Paranormal Romance / Vampiros y Hombres Lobo",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_ROMANTASY"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_CONTRALUZ",
+      "nombre": "Contraluz",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_AHAZELWOOD",
+      "nombre": "Ali Hazelwood",
+      "seudonimo": "Ali Hazelwood (Seudónimo literario)",
+      "nacionalidad": "Italia / Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 448,
+      "ano_primera_publicacion": 2024,
+      "fecha_edicion": "15-02-2024",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Paranormal Romance / Vampiros y Hombres Lobo"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788417854973"
+  },
+  {
+    "codigo_libro": "ESP_092",
+    "isbn": "9788420435572",
+    "isbn_13": "9788420435572",
+    "isbn_10": null,
+    "titulo": "La red púrpura",
+    "subtitulo": "Serie Inspectora Elena Blanco 2",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/72/9788420435572.jpg",
+    "portada_local_path": "portadas\\ESP_092_9788420435572.jpg",
+    "descripcion": "Elena Blanco descubre que su hijo desaparecido hace años podría seguir vivo en las garras de la Red Púrpura, una organización clandestina de la deep web.",
+    "categoria": {
+      "categoria_principal": "Novela Negra / Thriller",
+      "todas_categorias": [
+        "Novela Negra / Thriller",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_THRILLER"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_ALFAGUARA",
+      "nombre": "Alfaguara",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_CMOLA",
+      "nombre": "Carmen Mola",
+      "seudonimo": "Jorge Díaz, Agustín Martínez y Antonio Mercero",
+      "nacionalidad": "España"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 432,
+      "ano_primera_publicacion": 2019,
+      "fecha_edicion": "04-04-2019",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Novela Negra / Thriller"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788420435572"
+  },
+  {
+    "codigo_libro": "ESP_093",
+    "isbn": "9788420435947",
+    "isbn_13": "9788420435947",
+    "isbn_10": null,
+    "titulo": "La nena",
+    "subtitulo": "Serie Inspectora Elena Blanco 3",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/47/9788420435947.jpg",
+    "portada_local_path": "portadas\\ESP_093_9788420435947.jpg",
+    "descripcion": "Es la noche del año nuevo chino y Chesca desaparece tras pasar la velada con un desconocido. La BAC deberá encontrarla contra reloj en una granja clandestina.",
+    "categoria": {
+      "categoria_principal": "Novela Negra / Thriller",
+      "todas_categorias": [
+        "Novela Negra / Thriller",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_THRILLER"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_ALFAGUARA",
+      "nombre": "Alfaguara",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_CMOLA",
+      "nombre": "Carmen Mola",
+      "seudonimo": "Jorge Díaz, Agustín Martínez y Antonio Mercero",
+      "nacionalidad": "España"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 392,
+      "ano_primera_publicacion": 2020,
+      "fecha_edicion": "28-05-2020",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Novela Negra / Thriller"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788420435947"
+  },
+  {
+    "codigo_libro": "ESP_094",
+    "isbn": "9788420461878",
+    "isbn_13": "9788420461878",
+    "isbn_10": null,
+    "titulo": "Las madres",
+    "subtitulo": "Serie Inspectora Elena Blanco 4",
+    "portada_url_hd": "https://books.google.com/books/content?vid=ISBN9788420461878&printsec=frontcover&img=1&zoom=3",
+    "portada_local_path": "portadas\\ESP_094_9788420461878.jpg",
+    "descripcion": "Un hombre es encontrado muerto en una furgoneta abandonada con una criatura recién nacida en su interior. La investigación destapa una trama que salpica a las altas esferas.",
+    "categoria": {
+      "categoria_principal": "Novela Negra / Thriller",
+      "todas_categorias": [
+        "Novela Negra / Thriller",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_THRILLER"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_ALFAGUARA",
+      "nombre": "Alfaguara",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_CMOLA",
+      "nombre": "Carmen Mola",
+      "seudonimo": "Jorge Díaz, Agustín Martínez y Antonio Mercero",
+      "nacionalidad": "España"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 464,
+      "ano_primera_publicacion": 2022,
+      "fecha_edicion": "27-09-2022",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Novela Negra / Thriller"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788420461878"
+  },
+  {
+    "codigo_libro": "ESP_095",
+    "isbn": "9788408277255",
+    "isbn_13": "9788408277255",
+    "isbn_10": null,
+    "titulo": "El infierno",
+    "subtitulo": "Thriller Histórico",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/55/9788408277255.jpg",
+    "portada_local_path": "portadas\\ESP_095_9788408277255.jpg",
+    "descripcion": "Madrid, 1866. En medio del levantamiento de los sargentos en San Gil, Leonor y Mauro huyen a La Habana colonial sin saber que allí les aguarda un auténtico infierno de esclavitud y rituales.",
+    "categoria": {
+      "categoria_principal": "Thriller Histórico",
+      "todas_categorias": [
+        "Thriller Histórico",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_THRILLER"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_PLANETA",
+      "nombre": "Editorial Planeta",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_CMOLA",
+      "nombre": "Carmen Mola",
+      "seudonimo": "Jorge Díaz, Agustín Martínez y Antonio Mercero",
+      "nacionalidad": "España"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 480,
+      "ano_primera_publicacion": 2023,
+      "fecha_edicion": "04-10-2023",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa dura con sobrecubierta",
+      "clasificacion_thematic": "Thriller Histórico"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788408277255"
+  },
+  {
+    "codigo_libro": "ESP_096",
+    "isbn": "9788408154167",
+    "isbn_13": "9788408154167",
+    "isbn_10": null,
+    "titulo": "El silencio de la ciudad blanca",
+    "subtitulo": "Trilogía Ciudad Blanca 1",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/67/9788408154167.jpg",
+    "portada_local_path": "portadas\\ESP_096_9788408154167.jpg",
+    "descripcion": "Vitoria, 2016. Los cadáveres de un chico y una chica de veinte años aparecen desnudos en la cripta de la Catedral Vieja con flores de eguzkilore en las manos, reiniciando crímenes rituales de hace veinte años.",
+    "categoria": {
+      "categoria_principal": "Novela Negra / Thriller Arqueológico",
+      "todas_categorias": [
+        "Novela Negra / Thriller Arqueológico",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_THRILLER"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_PLANETA",
+      "nombre": "Editorial Planeta",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_EGSAENZ",
+      "nombre": "Eva García Sáenz de Urturi",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "España"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 480,
+      "ano_primera_publicacion": 2016,
+      "fecha_edicion": "12-04-2016",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa dura con sobrecubierta",
+      "clasificacion_thematic": "Novela Negra / Thriller Arqueológico"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788408154167"
+  },
+  {
+    "codigo_libro": "ESP_097",
+    "isbn": "9788408252870",
+    "isbn_13": "9788408252870",
+    "isbn_10": null,
+    "titulo": "El libro negro de las horas",
+    "subtitulo": "Serie Kraken",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/70/9788408252870.jpg",
+    "portada_local_path": "portadas\\ESP_097_9788408252870.jpg",
+    "descripcion": "Unai López de Ayala recibe una llamada anónima: 'Tienes siete días para encontrar el legendario Libro Negro de las Horas o tu madre morirá'. Pero su madre lleva muerta cuarenta años.",
+    "categoria": {
+      "categoria_principal": "Thriller Bibliográfico / Novela Negra",
+      "todas_categorias": [
+        "Thriller Bibliográfico / Novela Negra",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_THRILLER"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_PLANETA",
+      "nombre": "Editorial Planeta",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_EGSAENZ",
+      "nombre": "Eva García Sáenz de Urturi",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "España"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 384,
+      "ano_primera_publicacion": 2022,
+      "fecha_edicion": "02-02-2022",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa dura con sobrecubierta",
+      "clasificacion_thematic": "Thriller Bibliográfico / Novela Negra"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788408252870"
+  },
+  {
+    "codigo_libro": "ESP_098",
+    "isbn": "9788408269557",
+    "isbn_13": "9788408269557",
+    "isbn_10": null,
+    "titulo": "El ángel de la ciudad",
+    "subtitulo": "Serie Kraken",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/57/9788408269557.jpg",
+    "portada_local_path": "portadas\\ESP_098_9788408269557.jpg",
+    "descripcion": "En una Venecia gótica y envuelta en niebla, un incendio en un palazzo aristocrático coincide con una serie de crímenes que conectan la pintura renacentista con el pasado de Kraken.",
+    "categoria": {
+      "categoria_principal": "Thriller / Arte y Misterio",
+      "todas_categorias": [
+        "Thriller / Arte y Misterio",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_THRILLER"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_PLANETA",
+      "nombre": "Editorial Planeta",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_EGSAENZ",
+      "nombre": "Eva García Sáenz de Urturi",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "España"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 400,
+      "ano_primera_publicacion": 2023,
+      "fecha_edicion": "29-03-2023",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa dura con sobrecubierta",
+      "clasificacion_thematic": "Thriller / Arte y Misterio"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788408269557"
+  },
+  {
+    "codigo_libro": "ESP_099",
+    "isbn": "9788491295594",
+    "isbn_13": "9788491295594",
+    "isbn_10": null,
+    "titulo": "El cuco de cristal",
+    "subtitulo": "Novela de suspense",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/94/9788491295594.jpg",
+    "portada_local_path": "portadas\\ESP_099_9788491295594.jpg",
+    "descripcion": "Cora Merlo recibe un trasplante urgente de corazón. Para agradecer a la familia del donante, viaja a un enigmático pueblo de Misuri donde una joven desapareció veinte años atrás.",
+    "categoria": {
+      "categoria_principal": "Thriller Psicológico",
+      "todas_categorias": [
+        "Thriller Psicológico",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_THRILLER"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_SUMA",
+      "nombre": "Suma de Letras",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_JCASTILLO",
+      "nombre": "Javier Castillo",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "España"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 496,
+      "ano_primera_publicacion": 2023,
+      "fecha_edicion": "02-02-2023",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Thriller Psicológico"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788491295594"
+  },
+  {
+    "codigo_libro": "ESP_100",
+    "isbn": "9788466657969",
+    "isbn_13": "9788466657969",
+    "isbn_10": null,
+    "titulo": "Cicatriz",
+    "subtitulo": "Novela de intriga y obsesión",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/69/9788466657969.jpg",
+    "portada_local_path": "portadas\\ESP_100_9788466657969.jpg",
+    "descripcion": "Simon Sax es un joven informático tímido a punto de convertirse en multimillonario. Conoce por internet a Irina, una misteriosa mujer ucraniana con una cicatriz en la mejilla.",
+    "categoria": {
+      "categoria_principal": "Thriller / Suspense Tecnológico",
+      "todas_categorias": [
+        "Thriller / Suspense Tecnológico",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_THRILLER"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_EDICIONESB",
+      "nombre": "Ediciones B",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_JGJURADO",
+      "nombre": "Juan Gómez-Jurado",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "España"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 576,
+      "ano_primera_publicacion": 2016,
+      "fecha_edicion": "29-09-2016",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Thriller / Suspense Tecnológico"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788466657969"
+  },
+  {
+    "codigo_libro": "ESP_101",
+    "isbn": "9788466654746",
+    "isbn_13": "9788466654746",
+    "isbn_10": null,
+    "titulo": "El paciente",
+    "subtitulo": "Novela de suspense médico",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/46/9788466654746.jpg",
+    "portada_local_path": "portadas\\ESP_101_9788466654746.jpg",
+    "descripcion": "El doctor David Evans se enfrenta a la peor disyuntiva moral: un psicópata ha secuestrado a su hija y le exige que deje morir en el quirófano a su próximo paciente: el presidente de Estados Unidos.",
+    "categoria": {
+      "categoria_principal": "Thriller Psicológico / Médico",
+      "todas_categorias": [
+        "Thriller Psicológico / Médico",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_THRILLER"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_EDICIONESB",
+      "nombre": "Ediciones B",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_JGJURADO",
+      "nombre": "Juan Gómez-Jurado",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "España"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 480,
+      "ano_primera_publicacion": 2016,
+      "fecha_edicion": "20-01-2016",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Thriller Psicológico / Médico"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788466654746"
+  },
+  {
+    "codigo_libro": "ESP_102",
+    "isbn": "9788420414065",
+    "isbn_13": "9788420414065",
+    "isbn_10": null,
+    "titulo": "La verdad sobre el caso Harry Quebert",
+    "subtitulo": "Novela de intriga literaria",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/65/9788420414065.jpg",
+    "portada_local_path": "portadas\\ESP_102_9788420414065.jpg",
+    "descripcion": "Marcus Goldman intenta ayudar a su mentor, el célebre novelista Harry Quebert, cuando el cadáver de Nola Kellergan aparece enterrado en su jardín treinta y tres años después de desaparecer.",
+    "categoria": {
+      "categoria_principal": "Misterio / Suspense Literario",
+      "todas_categorias": [
+        "Misterio / Suspense Literario",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_THRILLER"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_ALFAGUARA",
+      "nombre": "Alfaguara",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_JDICKER",
+      "nombre": "Joël Dicker",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Suiza"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 672,
+      "ano_primera_publicacion": 2016,
+      "fecha_edicion": "10-03-2016",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Misterio / Suspense Literario"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788420414065"
+  },
+  {
+    "codigo_libro": "ESP_103",
+    "isbn": "9788420462745",
+    "isbn_13": "9788420462745",
+    "isbn_10": null,
+    "titulo": "El caso Alaska Sanders",
+    "subtitulo": "Secuela de Harry Quebert",
+    "portada_url_hd": "https://books.google.com/books/content?vid=ISBN9788420462745&printsec=frontcover&img=1&zoom=3",
+    "portada_local_path": "portadas\\ESP_103_9788420462745.jpg",
+    "descripcion": "Once años después de condenar a los supuestos culpables, el asesinato de la joven Alaska Sanders vuelve a abrirse cuando el sargento Perry Gahalowood recibe una carta inquietante.",
+    "categoria": {
+      "categoria_principal": "Misterio / Suspense",
+      "todas_categorias": [
+        "Misterio / Suspense",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_THRILLER"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_ALFAGUARA",
+      "nombre": "Alfaguara",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_JDICKER",
+      "nombre": "Joël Dicker",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Suiza"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 592,
+      "ano_primera_publicacion": 2022,
+      "fecha_edicion": "23-06-2022",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Misterio / Suspense"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788420462745"
+  },
+  {
+    "codigo_libro": "ESP_105",
+    "isbn": "9788420464626",
+    "isbn_13": "9788420464626",
+    "isbn_10": null,
+    "titulo": "Mañana, y mañana, y mañana",
+    "subtitulo": "Novela sobre el amor y los videojuegos",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t7/26/9788420464626.jpg",
+    "portada_local_path": "portadas\\ESP_105_9788420464626.jpg",
+    "descripcion": "Sam y Sadie son dos amigos de la infancia que se reencuentran en la universidad y crean un videojuego mítico que les aporta fama mundial, dinero y grandes desafíos emocionales.",
+    "categoria": {
+      "categoria_principal": "Ficción Contemporánea / Videojuegos",
+      "todas_categorias": [
+        "Ficción Contemporánea / Videojuegos",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_FICCION"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_ALFAGUARA",
+      "nombre": "Alianza / Alfaguara",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_GZEVIN",
+      "nombre": "Gabrielle Zevin",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Estados Unidos"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 448,
+      "ano_primera_publicacion": 2023,
+      "fecha_edicion": "16-03-2023",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Ficción Contemporánea / Videojuegos"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788420464626"
+  },
+  {
+    "codigo_libro": "ESP_106",
+    "isbn": "9788499926223",
+    "isbn_13": "9788499926223",
+    "isbn_10": null,
+    "titulo": "Sapiens: De animales a dioses",
+    "subtitulo": "Breve historia de la humanidad",
+    "portada_url_hd": "https://imagessl2.casadellibro.com/a/l/t0/23/9788499926223.jpg",
+    "portada_local_path": "portadas\\ESP_106_9788499926223.jpg",
+    "descripcion": "El ensayo multidisciplinar que revolucionó el mundo: cómo una especie insignificante de simios se convirtió en la gobernante indiscutible del planeta Tierra.",
+    "categoria": {
+      "categoria_principal": "Historia / Antropología / No Ficción",
+      "todas_categorias": [
+        "Historia / Antropología / No Ficción",
+        "Bestseller Contemporáneo",
+        "Lectura Recomendada"
+      ],
+      "codigo_categoria": "CAT_ENSAYO"
+    },
+    "editorial": {
+      "codigo_editorial": "ED_DEBATE",
+      "nombre": "Debate",
+      "pais_origen": "España"
+    },
+    "autor": {
+      "codigo_autor": "AUT_YNHARARI",
+      "nombre": "Yuval Noah Harari",
+      "seudonimo": "Ninguno (Nombre oficial)",
+      "nacionalidad": "Israel"
+    },
+    "ficha_tecnica": {
+      "numero_paginas": 496,
+      "ano_primera_publicacion": 2016,
+      "fecha_edicion": "01-09-2016",
+      "idiomas_disponibles": [
+        "Español (Castellano)"
+      ],
+      "formato": "Tapa blanda con solapas",
+      "clasificacion_thematic": "Historia / Antropología / No Ficción"
+    },
+    "fuente_origen": "https://www.casadellibro.com/libro/9788499926223"
+  }
+]
